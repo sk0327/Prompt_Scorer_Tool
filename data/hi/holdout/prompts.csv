@@ -1,0 +1,7 @@
+﻿id,domain,persona,type,age,annual_budget,household,intent,trigger,planted_fault,prompt
+hi-hol-001,Health insurance,single young adult,standard,35,8000,single adult,cashless hospitals,new baby,,"I'm single, 35, just had a baby and can spend 8000; which plan has cashless hospitals?"
+hi-hol-002,Health insurance,family with children,conversational,41,40000,family with children,lower premium,policy renewal due,,"My renewal is next month and money's tight. I'm 41, with kids and 40000 to spend, so I need a cheaper plan."
+hi-hol-003,Health insurance,senior couple,keyword,71,35000,senior couple,cashless hospitals,premium hike,,senior couple 71 budget 35000 cashless hospitals premium hike
+hi-hol-004,Health insurance,single young adult,keyword,24,18000,single adult,wider coverage,policy renewal due,,single 24 budget 18000 wider coverage renewal
+hi-hol-005,Health insurance,family with children,standard,46,30000,family with children,lower premium,premium hike,wrong_detail,"After the premium hike, I'm 64 with kids and 30000 to spend; which plan is cheaper?"
+hi-hol-006,Health insurance,senior couple,conversational,66,25000,senior couple,wider coverage,job change,missing_trigger,"My wife and I are retired. I'm 66, we can spend 25000, and we want wider coverage than we have now."

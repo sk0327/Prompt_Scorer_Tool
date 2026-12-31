@@ -1,0 +1,81 @@
+{
+ "code": "cloud",
+ "subject": "Enterprise cloud",
+ "money": "monthly_spend",
+ "profile": "company",
+ "number": "employees",
+ "intents": [
+  "lower software cost",
+  "stronger security",
+  "easier integration"
+ ],
+ "triggers": [
+  "contract renewal",
+  "security incident",
+  "rapid growth"
+ ],
+ "personas": [
+  {
+   "id": "e1",
+   "description": "IT head at a retail chain",
+   "profile_value": "retail chain",
+   "ages": [
+    250,
+    400,
+    600
+   ],
+   "money": [
+    5000,
+    8000,
+    12000
+   ]
+  },
+  {
+   "id": "e2",
+   "description": "operations lead at a logistics firm",
+   "profile_value": "logistics firm",
+   "ages": [
+    120,
+    180,
+    320
+   ],
+   "money": [
+    3000,
+    4500,
+    7000
+   ]
+  },
+  {
+   "id": "e3",
+   "description": "founder of a fintech startup",
+   "profile_value": "fintech startup",
+   "ages": [
+    20,
+    45,
+    80
+   ],
+   "money": [
+    1500,
+    2000,
+    2500
+   ]
+  }
+ ],
+ "match": {
+  "details": {
+   "retail chain": "\\b(retail\\w*|stores?|shops?)\\b",
+   "logistics firm": "\\b(logistics|freight|fleet|warehous\\w*|shipping|courier)\\b",
+   "fintech startup": "\\b(fintech|startup|payments?)\\b"
+  },
+  "intent": {
+   "lower software cost": "\\b(cheap\\w*|cost\\w*|lower\\w*|save|reduce\\w*|cut|spend less|affordab\\w*)\\b",
+   "stronger security": "\\b(secur\\w*|protect\\w*|safer|compliance|encrypt\\w*)\\b",
+   "easier integration": "\\b(integrat\\w*|connect\\w*|plug(s|ged)? in|apis?|works with)\\b"
+  },
+  "trigger": {
+   "contract renewal": "\\b(renew\\w*|contract (ends?|ending|expir\\w*|is up))\\b",
+   "security incident": "\\b(breach\\w*|incident|hack\\w*|attack\\w*|phishing|ransomware)\\b",
+   "rapid growth": "\\b(grow(ing|th|n)|scal(e|ing)|doubl\\w*|expan\\w*|hiring)\\b"
+  }
+ }
+}

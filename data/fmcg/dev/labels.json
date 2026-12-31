@@ -1,0 +1,56 @@
+[
+ {
+  "prompt_id": "fmcg-dev-010",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "fmcg-dev-011",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "fmcg-dev-012",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "fmcg-dev-013",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "fmcg-dev-014",
+  "check": "missing_intent"
+ },
+ {
+  "prompt_id": "fmcg-dev-015",
+  "check": "missing_trigger"
+ },
+ {
+  "prompt_id": "fmcg-dev-016",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "fmcg-dev-017",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "fmcg-dev-018",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "fmcg-dev-019",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "fmcg-dev-020",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "fmcg-dev-021",
+  "check": "similarity",
+  "partner": "fmcg-dev-022"
+ },
+ {
+  "prompt_id": "fmcg-dev-022",
+  "check": "similarity",
+  "partner": "fmcg-dev-021"
+ }
+]

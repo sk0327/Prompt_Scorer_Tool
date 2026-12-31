@@ -1,0 +1,12 @@
+spread|p1|k|25|500|0|0||contract ending cheaper broadband alone 25 500
+spread|p1|s|25|700|1|2||I'm 25, live alone and pay 700; I'm moving home, so which plan is faster?
+spread|p1|c|25|900|2|3||My connection keeps dropping. I'm 25, by myself, pay 900, and I need something stable.
+spread|p3|k|25|500|0|1||price rise cheaper wifi flatshare 25 500
+spread|p3|s|25|700|2|0||Our contract ends soon; I'm 25 and share a flat on 700, so which network drops less?
+spread|p3|c|25|900|1|2||We're moving flat soon. I'm 25, share with flatmates, pay 900, and want faster internet.
+spread|p1|k|25|700|1|1||price rise faster internet solo 25 700
+spread|p1|s|25|500|0|3||I'm 25, live alone and pay 500, but my line keeps dropping; where can I pay less?
+spread|p3|c|25|700|0|0||My flat's contract is ending. I'm 25, we flatmates pay 700, and I want to pay less.
+spread|p1|k|25|900|2|2||moving home stable broadband single 25 900
+spread|p1|s|35|700|0|1||Since the price rise to 700, what costs less for a 35 year old living alone?
+spread|p3|k|45|900|1|0||contract ending faster flatmates internet 45 900

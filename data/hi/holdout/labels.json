@@ -1,0 +1,10 @@
+[
+ {
+  "prompt_id": "hi-hol-005",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "hi-hol-006",
+  "check": "missing_trigger"
+ }
+]

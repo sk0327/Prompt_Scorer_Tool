@@ -1,0 +1,56 @@
+[
+ {
+  "prompt_id": "wealth-dev-010",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "wealth-dev-011",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "wealth-dev-012",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "wealth-dev-013",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "wealth-dev-014",
+  "check": "missing_intent"
+ },
+ {
+  "prompt_id": "wealth-dev-015",
+  "check": "missing_trigger"
+ },
+ {
+  "prompt_id": "wealth-dev-016",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "wealth-dev-017",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "wealth-dev-018",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "wealth-dev-019",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "wealth-dev-020",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "wealth-dev-021",
+  "check": "similarity",
+  "partner": "wealth-dev-022"
+ },
+ {
+  "prompt_id": "wealth-dev-022",
+  "check": "similarity",
+  "partner": "wealth-dev-021"
+ }
+]

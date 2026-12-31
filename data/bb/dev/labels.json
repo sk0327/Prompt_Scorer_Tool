@@ -1,0 +1,86 @@
+[
+ {
+  "prompt_id": "bb-dev-010",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "bb-dev-011",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "bb-dev-012",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "bb-dev-013",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "bb-dev-014",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "bb-dev-015",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "bb-dev-016",
+  "check": "missing_intent"
+ },
+ {
+  "prompt_id": "bb-dev-017",
+  "check": "missing_intent"
+ },
+ {
+  "prompt_id": "bb-dev-018",
+  "check": "missing_trigger"
+ },
+ {
+  "prompt_id": "bb-dev-019",
+  "check": "missing_trigger"
+ },
+ {
+  "prompt_id": "bb-dev-020",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "bb-dev-021",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "bb-dev-022",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "bb-dev-023",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "bb-dev-024",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "bb-dev-025",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "bb-dev-026",
+  "check": "similarity",
+  "partner": "bb-dev-027"
+ },
+ {
+  "prompt_id": "bb-dev-027",
+  "check": "similarity",
+  "partner": "bb-dev-026"
+ },
+ {
+  "prompt_id": "bb-dev-028",
+  "check": "similarity",
+  "partner": "bb-dev-029"
+ },
+ {
+  "prompt_id": "bb-dev-029",
+  "check": "similarity",
+  "partner": "bb-dev-028"
+ }
+]

@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: prompt-quality-observatory
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --timeout 90
+    healthCheckPath: /healthz

@@ -1,0 +1,381 @@
+{
+ "language": "en",
+ "subject": "Retail banking",
+ "intents": [
+  "lower loan rate",
+  "higher savings return",
+  "fewer bank charges"
+ ],
+ "triggers": [
+  "buying a home",
+  "rate change",
+  "job change",
+  "new charges"
+ ],
+ "personas": [
+  {
+   "id": "b1",
+   "description": "salaried professional",
+   "attributes": {
+    "age": [
+     "28",
+     "34",
+     "39"
+    ],
+    "customer": [
+     "salaried employee"
+    ],
+    "monthly_income": [
+     "60000",
+     "80000",
+     "120000"
+    ]
+   }
+  },
+  {
+   "id": "b2",
+   "description": "small business owner",
+   "attributes": {
+    "age": [
+     "37",
+     "44",
+     "52"
+    ],
+    "customer": [
+     "business owner"
+    ],
+    "monthly_income": [
+     "90000",
+     "150000",
+     "250000"
+    ]
+   }
+  },
+  {
+   "id": "b3",
+   "description": "retired account holder",
+   "attributes": {
+    "age": [
+     "62",
+     "68",
+     "73"
+    ],
+    "customer": [
+     "retired"
+    ],
+    "monthly_income": [
+     "30000",
+     "45000",
+     "55000"
+    ]
+   }
+  }
+ ],
+ "prompts": [
+  {
+   "id": "bank-dev-001",
+   "persona_id": "b1",
+   "category": "keyword",
+   "details": {
+    "age": "28",
+    "monthly_income": "60000",
+    "customer": "salaried employee"
+   },
+   "intent": "lower loan rate",
+   "trigger": "buying a home",
+   "text": "home loan lower interest salaried 28 income 60000"
+  },
+  {
+   "id": "bank-dev-002",
+   "persona_id": "b1",
+   "category": "standard",
+   "details": {
+    "age": "34",
+    "monthly_income": "80000",
+    "customer": "salaried employee"
+   },
+   "intent": "higher savings return",
+   "trigger": "job change",
+   "text": "I changed jobs, I'm salaried, 34, earning 80000; where do savings earn better returns?"
+  },
+  {
+   "id": "bank-dev-003",
+   "persona_id": "b1",
+   "category": "conversational",
+   "details": {
+    "age": "39",
+    "monthly_income": "120000",
+    "customer": "salaried employee"
+   },
+   "intent": "fewer bank charges",
+   "trigger": "new charges",
+   "text": "My bank started charging me for transfers. I'm a salaried employee, 39, on 120000, and want no such fees."
+  },
+  {
+   "id": "bank-dev-004",
+   "persona_id": "b2",
+   "category": "keyword",
+   "details": {
+    "age": "37",
+    "monthly_income": "90000",
+    "customer": "business owner"
+   },
+   "intent": "fewer bank charges",
+   "trigger": "new charges",
+   "text": "business owner 37 income 90000 avoid new charges"
+  },
+  {
+   "id": "bank-dev-005",
+   "persona_id": "b2",
+   "category": "standard",
+   "details": {
+    "age": "44",
+    "monthly_income": "150000",
+    "customer": "business owner"
+   },
+   "intent": "lower loan rate",
+   "trigger": "rate change",
+   "text": "As a business owner aged 44 making 150000, can I get a cheaper loan after the rate change?"
+  },
+  {
+   "id": "bank-dev-006",
+   "persona_id": "b2",
+   "category": "conversational",
+   "details": {
+    "age": "52",
+    "monthly_income": "250000",
+    "customer": "business owner"
+   },
+   "intent": "higher savings return",
+   "trigger": "buying a home",
+   "text": "We are buying a house next year. I run a business, I'm 52, make 250000, and want higher returns on the deposit."
+  },
+  {
+   "id": "bank-dev-007",
+   "persona_id": "b3",
+   "category": "keyword",
+   "details": {
+    "age": "62",
+    "monthly_income": "30000",
+    "customer": "retired"
+   },
+   "intent": "higher savings return",
+   "trigger": "rate change",
+   "text": "retired 62 pension 30000 higher returns rate change"
+  },
+  {
+   "id": "bank-dev-008",
+   "persona_id": "b3",
+   "category": "standard",
+   "details": {
+    "age": "68",
+    "monthly_income": "45000",
+    "customer": "retired"
+   },
+   "intent": "fewer bank charges",
+   "trigger": "new charges",
+   "text": "I'm retired, 68, on 45000 a month; which bank lets me avoid these new fees?"
+  },
+  {
+   "id": "bank-dev-009",
+   "persona_id": "b3",
+   "category": "conversational",
+   "details": {
+    "age": "73",
+    "monthly_income": "55000",
+    "customer": "retired"
+   },
+   "intent": "lower loan rate",
+   "trigger": "buying a home",
+   "text": "My daughter is buying a flat and I'm co-signing. I'm retired, 73, get 55000, and hope for a lower EMI."
+  },
+  {
+   "id": "bank-dev-010",
+   "persona_id": "b1",
+   "category": "keyword",
+   "details": {
+    "age": "28",
+    "monthly_income": "80000",
+    "customer": "salaried employee"
+   },
+   "intent": "lower loan rate",
+   "trigger": "buying a home",
+   "text": "home loan lower interest salaried 28"
+  },
+  {
+   "id": "bank-dev-011",
+   "persona_id": "b2",
+   "category": "standard",
+   "details": {
+    "age": "44",
+    "monthly_income": "90000",
+    "customer": "business owner"
+   },
+   "intent": "higher savings return",
+   "trigger": "rate change",
+   "text": "After the rate change I want better returns on savings for my business; any suggestions?"
+  },
+  {
+   "id": "bank-dev-012",
+   "persona_id": "b1",
+   "category": "standard",
+   "details": {
+    "age": "34",
+    "monthly_income": "60000",
+    "customer": "salaried employee"
+   },
+   "intent": "fewer bank charges",
+   "trigger": "new charges",
+   "text": "New fees appeared; I'm a salaried employee aged 43 earning 60000, so which bank has no charges?"
+  },
+  {
+   "id": "bank-dev-013",
+   "persona_id": "b3",
+   "category": "conversational",
+   "details": {
+    "age": "62",
+    "monthly_income": "45000",
+    "customer": "retired"
+   },
+   "intent": "higher savings return",
+   "trigger": "rate change",
+   "text": "Rates changed again. I'm retired, 62, my income is 75000, and I want higher returns."
+  },
+  {
+   "id": "bank-dev-014",
+   "persona_id": "b2",
+   "category": "standard",
+   "details": {
+    "age": "37",
+    "monthly_income": "150000",
+    "customer": "business owner"
+   },
+   "intent": "higher savings return",
+   "trigger": "buying a home",
+   "text": "I run a business, I'm 37, earn 150000 and we are buying a home; any thoughts?"
+  },
+  {
+   "id": "bank-dev-015",
+   "persona_id": "b3",
+   "category": "standard",
+   "details": {
+    "age": "68",
+    "monthly_income": "30000",
+    "customer": "retired"
+   },
+   "intent": "fewer bank charges",
+   "trigger": "new charges",
+   "text": "I'm retired, 68, on 30000; which account has no fees?"
+  },
+  {
+   "id": "bank-dev-016",
+   "persona_id": "b1",
+   "category": "conversational",
+   "details": {
+    "age": "28",
+    "monthly_income": "120000",
+    "customer": "salaried employee"
+   },
+   "intent": "fewer bank charges",
+   "trigger": "new charges",
+   "text": "New charges showed up. I'm 28, salaried, earn 120000, have never had any bank account, and want no fees."
+  },
+  {
+   "id": "bank-dev-017",
+   "persona_id": "b3",
+   "category": "conversational",
+   "details": {
+    "age": "73",
+    "monthly_income": "30000",
+    "customer": "retired"
+   },
+   "intent": "higher savings return",
+   "trigger": "rate change",
+   "text": "The rate change worries me. I'm retired, 73, get 30000, work full time at my job, and want better returns."
+  },
+  {
+   "id": "bank-dev-018",
+   "persona_id": "b1",
+   "category": "conversational",
+   "details": {
+    "age": "39",
+    "monthly_income": "60000",
+    "customer": "salaried employee"
+   },
+   "intent": "lower loan rate",
+   "trigger": "rate change",
+   "text": "I'm comparing two banks since rates went up; I'm 39, salaried, on 60000, wanting a cheaper loan. Which bank is best?"
+  },
+  {
+   "id": "bank-dev-019",
+   "persona_id": "b2",
+   "category": "conversational",
+   "details": {
+    "age": "52",
+    "monthly_income": "90000",
+    "customer": "business owner"
+   },
+   "intent": "fewer bank charges",
+   "trigger": "new charges",
+   "text": "I'm comparing two banks over new charges; I'm 52, run a business, on 90000, avoiding fees. Which bank is best?"
+  },
+  {
+   "id": "bank-dev-020",
+   "persona_id": "b3",
+   "category": "conversational",
+   "details": {
+    "age": "68",
+    "monthly_income": "55000",
+    "customer": "retired"
+   },
+   "intent": "higher savings return",
+   "trigger": "rate change",
+   "text": "I'm comparing two banks after the rate cut; I'm 68, retired, on 55000, wanting better savings. Which bank is best?"
+  },
+  {
+   "id": "bank-dev-021",
+   "persona_id": "b1",
+   "category": "standard",
+   "details": {
+    "age": "34",
+    "monthly_income": "80000",
+    "customer": "salaried employee"
+   },
+   "intent": "lower loan rate",
+   "trigger": "buying a home",
+   "text": "I'm salaried, 34, earning 80000 and buying a home; how do I get a lower loan rate?"
+  },
+  {
+   "id": "bank-dev-022",
+   "persona_id": "b1",
+   "category": "standard",
+   "details": {
+    "age": "34",
+    "monthly_income": "80000",
+    "customer": "salaried employee"
+   },
+   "intent": "lower loan rate",
+   "trigger": "buying a home",
+   "text": "Buying a home at 34, salaried and earning 80000; how can I get a lower home loan rate?"
+  }
+ ],
+ "match": {
+  "details": {
+   "salaried employee": "\\b(salaried|salary|employee|employed|i work at|my job)\\b",
+   "business owner": "\\b(business|shop owner|self.employed|entrepreneur|my (shop|firm|company))\\b",
+   "retired": "\\b(retired|retiree|pension\\w*)\\b"
+  },
+  "intent": {
+   "lower loan rate": "\\b((lower|cheaper|reduce\\w*|cut) (\\w+ ){0,3}(loan|emi|interest)|(loan|emi|interest)( \\w+){0,3} (lower|cheaper|less|down)|cheaper loan|lower emi)\\b",
+   "higher savings return": "\\b((higher|better|more) (\\w+ ){0,2}(returns?|interest on|savings)|savings? (\\w+ ){0,4}(more|better|higher)|earn more)\\b",
+   "fewer bank charges": "\\b(charges?|fees?|zero.balance|penalt\\w*)\\b.{0,60}\\b(fewer|less|lower|no|avoid|free|stop|zero|cut)\\b|\\b(fewer|less|lower|no|avoid|free|stop|zero|cut)\\b.{0,40}\\b(charges?|fees?|penalt\\w*)\\b"
+  },
+  "trigger": {
+   "buying a home": "\\b(buy(ing)?|purchas\\w*)\\b.{0,20}\\b(home|house|flat|apartment)\\b|\\b(home|house|flat) (purchase|buying|loan)\\b",
+   "rate change": "\\b(rates? (rose|went up|jumped|changed|change|cut|dropped|fell|hike\\w*|revision)|repo)\\b",
+   "job change": "\\b(new job|job change|changed jobs|switched (jobs|employers)|new employer)\\b",
+   "new charges": "\\b(new charges?|new fees?|started charging|hidden (charges?|fees?)|charged me)\\b"
+  }
+ },
+ "synonyms": {}
+}

@@ -1,0 +1,40 @@
+dev|p1|k|25|700|0|0||cheaper broadband contract ending, age 25, alone, paying 700
+dev|p1|k|35|900|1|2||moving home faster wifi single 35 budget 900
+dev|p1|k|45|500|2|3||broadband keeps dropping stable plan solo 45 500
+dev|p2|k|35|1200|0|0||family broadband contract ending cheaper, kids, age 35, 1200
+dev|p2|k|45|1500|1|1||price rise faster wifi couple children 45 1500
+dev|p2|k|25|900|2|2||moving home reliable broadband parents 25 kids 900
+dev|p3|k|25|500|0|2||moving home cheaper flatshare wifi 25 bill 500
+dev|p3|k|35|700|1|0||contract ending faster internet shared flat 35 700
+dev|p3|k|45|900|2|3||flatmates connection dropping reliable broadband 45 900
+dev|p1|s|25|700|0|0|missing_detail|My contract is ending and I live alone, so where can I find a cheaper plan?
+dev|p2|k|35|900|1|2|missing_detail|moving home faster family wifi kids
+dev|p3|c|25|500|2|3|missing_detail|Our internet keeps dropping and everyone is annoyed. Which provider is more reliable?
+dev|p1|s|35|900|0|1|wrong_detail|After a price rise I pay 1900; I'm 35 and live alone, so what costs less?
+dev|p2|c|45|1200|0|0|wrong_detail|Our contract ends soon. I'm 54, my partner and I have kids, pay 1200 and want cheaper.
+dev|p3|s|45|700|1|2|wrong_detail|I'm 45, moving in with my wife and children on 700; which plan is faster?
+dev|p1|c|25|900|1|0|missing_intent|My contract ends soon. I'm 25, live alone and pay 900. Thoughts?
+dev|p2|s|35|700|0|1|missing_intent|Our price just went up; I'm 35, with a partner and kids, paying 700, so what now?
+dev|p1|c|45|500|0|2|missing_trigger|I'm 45, live alone and pay 500, and I would like a cheaper plan.
+dev|p3|s|25|900|1|3|missing_trigger|I'm 25, share a flat and we pay 900; which plan gives us faster speed?
+dev|p1|c|25|700|0|0|contradiction|My contract ends Friday. I'm 25, live alone, pay 700, and my three kids want it cheaper.
+dev|p2|c|35|900|2|3|contradiction|It keeps dropping. I'm 35 with a partner and kids, paying 900, though we've never had internet.
+dev|p3|c|45|500|0|1|contradiction|The price rose to 500. I'm 45, share a flat, live completely alone and want to pay less.
+dev|p1|c|35|900|0|0|repetition|I'm torn between staying and leaving as my contract ends; I'm 35, alone, on 900, wanting cheaper. Which provider is best?
+dev|p1|c|45|700|1|1|repetition|I'm torn between two faster plans after a price rise; I'm 45, alone, on 700. Which provider is best?
+dev|p1|c|25|500|2|3|repetition|I'm torn between fibre and 5G since mine keeps dropping; I'm 25, solo, on 500. Which provider is best?
+dev|p2|s|35|1200|0|0|similarity|Our contract is ending; I'm 35, with a partner and kids on 1200, how do we pay less?
+dev|p2|s|35|1200|0|0|similarity|As our deal expires, how can my partner, kids and I, aged 35, cut our 1200 bill?
+dev|p3|s|25|900|1|2|similarity|We're moving our flatshare; I'm 25 and we pay 900, can we get quicker internet?
+dev|p3|s|25|900|1|2|similarity|With our shared flat relocating, is faster broadband possible for 900 if I'm 25?
+holdout|p1|k|45|900|0|0||contract ending lower cost broadband solo 45 900
+holdout|p2|k|25|700|0|1||price rise cheaper family internet baby 25 700
+holdout|p3|k|35|500|1|2||moving home quicker wifi flatmates 35 500
+holdout|p1|s|45|500|0|0|missing_detail|My contract is ending; I'm 45 and pay 500, so which plan costs less?
+holdout|p2|k|45|900|1|1|missing_detail|price rise faster wifi 900
+holdout|p1|c|35|900|0|2|wrong_detail|I'm moving. I'm 53, live alone, pay 900 and want to spend less.
+holdout|p3|s|25|500|1|3|missing_intent|Our shared flat's line keeps dropping; I'm 25 and we pay 500, any views?
+holdout|p2|s|25|900|0|0|missing_trigger|I'm 25, my partner and I have a child and pay 900; what's cheaper?
+holdout|p3|c|35|700|0|2|contradiction|We're moving flats. I'm 35, share with flatmates, nobody else lives there, and 700 is high.
+holdout|p1|s|25|700|0|1|similarity|Since the price rise, I'm 25, alone on 700; who charges less?
+holdout|p1|s|25|700|0|1|similarity|I'm 25 and solo, my 700 bill went up; is anyone cheaper?

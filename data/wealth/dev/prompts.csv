@@ -1,0 +1,23 @@
+﻿id,domain,persona,type,age,monthly_investment,investor,intent,trigger,planted_fault,prompt
+wealth-dev-001,Wealth management,first-time investor,keyword,23,2000,first-time investor,higher returns,salary hike,,beginner investor salary hike higher returns 23 2000
+wealth-dev-002,Wealth management,first-time investor,standard,26,5000,first-time investor,lower risk,market fall,,"I'm new to investing, 26, with 5000 monthly; since markets fell, what is a low-risk choice?"
+wealth-dev-003,Wealth management,first-time investor,conversational,29,8000,first-time investor,lower fees,salary hike,,"I just got a raise. I'm a first-time investor, 29, can put in 8000, and want low fees."
+wealth-dev-004,Wealth management,mid-career family planner,keyword,34,15000,planning for children,lower risk,market fall,,family investing market crash safer funds 34 15000
+wealth-dev-005,Wealth management,mid-career family planner,standard,39,25000,planning for children,higher returns,salary hike,,"With two kids, at 39, after a salary hike, where can 25000 a month get better returns?"
+wealth-dev-006,Wealth management,mid-career family planner,conversational,44,40000,planning for children,lower fees,market fall,,"The market dropped and I'm checking costs. I'm 44, saving 40000 for my daughter, and want lower fees."
+wealth-dev-007,Wealth management,pre-retiree,keyword,54,30000,near retirement,lower risk,retirement nearing,,near retirement low risk plan 54 invest 30000
+wealth-dev-008,Wealth management,pre-retiree,standard,57,50000,near retirement,lower fees,retirement nearing,,"Retirement is close; I'm 57 investing 50000 monthly, so which advisor charges lower fees?"
+wealth-dev-009,Wealth management,pre-retiree,conversational,59,75000,near retirement,higher returns,market fall,,"Markets crashed just before I retire. I'm 59, invest 75000, and still need decent returns."
+wealth-dev-010,Wealth management,first-time investor,standard,26,2000,first-time investor,higher returns,salary hike,missing_detail,I got a raise and I'm just starting out; which fund gives good returns?
+wealth-dev-011,Wealth management,mid-career family planner,keyword,39,15000,planning for children,lower risk,market fall,missing_detail,market fall safe funds for children
+wealth-dev-012,Wealth management,pre-retiree,standard,54,75000,near retirement,lower risk,retirement nearing,wrong_detail,"Retirement is near; I'm 45 investing 75000, what is the safer option?"
+wealth-dev-013,Wealth management,first-time investor,conversational,23,8000,first-time investor,lower fees,market fall,wrong_detail,"Markets fell. I'm a beginner, 23, investing 18000, and want low fees."
+wealth-dev-014,Wealth management,mid-career family planner,standard,34,25000,planning for children,higher returns,salary hike,missing_intent,"I have a son, I'm 34, invest 25000, and got an increment; any ideas?"
+wealth-dev-015,Wealth management,pre-retiree,standard,59,30000,near retirement,lower risk,market fall,missing_trigger,"I'm 59, planning for retirement with 30000 a month; what is safer?"
+wealth-dev-016,Wealth management,first-time investor,conversational,29,5000,first-time investor,higher returns,salary hike,contradiction,"My salary went up. I'm 29, a first-time investor with 5000, have traded stocks for twenty years, and want returns."
+wealth-dev-017,Wealth management,pre-retiree,conversational,57,50000,near retirement,lower risk,retirement nearing,contradiction,"Retirement is approaching. I'm 57, invest 50000, already retired a decade ago and still waiting to retire, wanting safety."
+wealth-dev-018,Wealth management,first-time investor,conversational,26,8000,first-time investor,higher returns,market fall,repetition,"I'm reviewing my portfolio since markets dipped; I'm 26, beginner, 8000, seeking returns. Which plan suits me best?"
+wealth-dev-019,Wealth management,mid-career family planner,conversational,44,15000,planning for children,lower fees,salary hike,repetition,"I'm reviewing my portfolio after my appraisal; I'm 44, two kids, 15000, watching fees. Which plan suits me best?"
+wealth-dev-020,Wealth management,pre-retiree,conversational,54,30000,near retirement,lower risk,retirement nearing,repetition,"I'm reviewing my portfolio with retirement soon; I'm 54, 30000, wanting safety. Which plan suits me best?"
+wealth-dev-021,Wealth management,mid-career family planner,standard,39,40000,planning for children,higher returns,salary hike,similarity,"I got a salary hike; I'm 39 with kids investing 40000, how can I get higher returns?"
+wealth-dev-022,Wealth management,mid-career family planner,standard,39,40000,planning for children,higher returns,salary hike,similarity,"After a salary hike, how can I get higher returns? I'm 39 with kids investing 40000."

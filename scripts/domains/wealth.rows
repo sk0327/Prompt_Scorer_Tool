@@ -1,0 +1,30 @@
+dev|w1|k|23|2000|0|0||beginner investor salary hike higher returns 23 2000
+dev|w1|s|26|5000|1|1||I'm new to investing, 26, with 5000 monthly; since markets fell, what is a low-risk choice?
+dev|w1|c|29|8000|2|0||I just got a raise. I'm a first-time investor, 29, can put in 8000, and want low fees.
+dev|w2|k|34|15000|1|1||family investing market crash safer funds 34 15000
+dev|w2|s|39|25000|0|0||With two kids, at 39, after a salary hike, where can 25000 a month get better returns?
+dev|w2|c|44|40000|2|1||The market dropped and I'm checking costs. I'm 44, saving 40000 for my daughter, and want lower fees.
+dev|w3|k|54|30000|1|2||near retirement low risk plan 54 invest 30000
+dev|w3|s|57|50000|2|2||Retirement is close; I'm 57 investing 50000 monthly, so which advisor charges lower fees?
+dev|w3|c|59|75000|0|1||Markets crashed just before I retire. I'm 59, invest 75000, and still need decent returns.
+dev|w1|s|26|2000|0|0|missing_detail|I got a raise and I'm just starting out; which fund gives good returns?
+dev|w2|k|39|15000|1|1|missing_detail|market fall safe funds for children
+dev|w3|s|54|75000|1|2|wrong_detail|Retirement is near; I'm 45 investing 75000, what is the safer option?
+dev|w1|c|23|8000|2|1|wrong_detail|Markets fell. I'm a beginner, 23, investing 18000, and want low fees.
+dev|w2|s|34|25000|0|0|missing_intent|I have a son, I'm 34, invest 25000, and got an increment; any ideas?
+dev|w3|s|59|30000|1|1|missing_trigger|I'm 59, planning for retirement with 30000 a month; what is safer?
+dev|w1|c|29|5000|0|0|contradiction|My salary went up. I'm 29, a first-time investor with 5000, have traded stocks for twenty years, and want returns.
+dev|w3|c|57|50000|1|2|contradiction|Retirement is approaching. I'm 57, invest 50000, already retired a decade ago and still waiting to retire, wanting safety.
+dev|w1|c|26|8000|0|1|repetition|I'm reviewing my portfolio since markets dipped; I'm 26, beginner, 8000, seeking returns. Which plan suits me best?
+dev|w2|c|44|15000|2|0|repetition|I'm reviewing my portfolio after my appraisal; I'm 44, two kids, 15000, watching fees. Which plan suits me best?
+dev|w3|c|54|30000|1|2|repetition|I'm reviewing my portfolio with retirement soon; I'm 54, 30000, wanting safety. Which plan suits me best?
+dev|w2|s|39|40000|0|0|similarity|I got a salary hike; I'm 39 with kids investing 40000, how can I get higher returns?
+dev|w2|s|39|40000|0|0|similarity|After a salary hike, how can I get higher returns? I'm 39 with kids investing 40000.
+holdout|w1|k|29|2000|1|1||never invested market crash safe option 29 2000
+holdout|w2|s|34|40000|2|0||My pay rise helps; I'm 34 with a daughter, investing 40000, who charges lower fees?
+holdout|w3|c|57|75000|0|2||I'm about to retire. I'm 57, invest 75000, and want my money to earn more.
+holdout|w1|k|23|5000|0|0||first-time investor appraisal returns 23 5000
+holdout|w2|s|44|25000|1|1|missing_detail|The market fell; what is a safer choice for my children?
+holdout|w3|s|59|50000|2|2|wrong_detail|Retirement is close; I'm 29 investing 50000, who has lower fees?
+holdout|w1|s|26|8000|2|0|missing_intent|I'm a beginner, 26, putting in 8000 after my raise; thoughts?
+holdout|w2|c|39|15000|1|1|contradiction|Markets crashed. I'm 39 with a son, invest 15000, have no children, and want something safe.

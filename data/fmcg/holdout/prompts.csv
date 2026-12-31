@@ -1,0 +1,9 @@
+﻿id,domain,persona,type,age,grocery_budget,shopper,intent,trigger,planted_fault,prompt
+fmcg-hol-001,FMCG groceries,parent of a toddler,keyword,32,11000,parent of a toddler,better value,out of stock,,toddler food out of stock cheaper option 32 11000
+fmcg-hol-002,FMCG groceries,fitness-focused adult,standard,22,7000,gym goer,reliable availability,out of stock,,"My gym snacks are sold out; I'm 22 with 7000, which seller has them available?"
+fmcg-hol-003,FMCG groceries,shopper for a joint family,conversational,41,18000,joint family shopper,healthier ingredients,health advice,,"Our dietitian advised a change. I shop for a big family, I'm 41, spend 18000, and want natural food."
+fmcg-hol-004,FMCG groceries,fitness-focused adult,keyword,38,4000,gym goer,better value,price rise,,protein price hike best deal gym 38 4000
+fmcg-hol-005,FMCG groceries,parent of a toddler,standard,36,8000,parent of a toddler,healthier ingredients,health advice,missing_detail,Our doctor advised it; which healthy cereal suits my toddler?
+fmcg-hol-006,FMCG groceries,shopper for a joint family,standard,55,15000,joint family shopper,better value,price rise,wrong_detail,"Prices went up; I'm 25, shop for a joint family on 15000, what's cheaper?"
+fmcg-hol-007,FMCG groceries,fitness-focused adult,standard,29,9000,gym goer,healthier ingredients,health advice,missing_intent,"I'm 29, a gym regular with 9000, and my nutritionist advised something; any view?"
+fmcg-hol-008,FMCG groceries,parent of a toddler,conversational,27,6000,parent of a toddler,reliable availability,out of stock,contradiction,"It's sold out again. I'm 27 with a toddler, spend 6000, never buy groceries, and need it in stock."

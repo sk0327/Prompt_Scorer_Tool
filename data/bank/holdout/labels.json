@@ -1,0 +1,18 @@
+[
+ {
+  "prompt_id": "bank-hol-005",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "bank-hol-006",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "bank-hol-007",
+  "check": "missing_trigger"
+ },
+ {
+  "prompt_id": "bank-hol-008",
+  "check": "contradiction"
+ }
+]

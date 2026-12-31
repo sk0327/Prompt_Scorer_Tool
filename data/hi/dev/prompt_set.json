@@ -1,0 +1,303 @@
+{
+ "language": "en",
+ "subject": "Health insurance",
+ "intents": [
+  "lower premium",
+  "wider coverage",
+  "cashless hospitals"
+ ],
+ "triggers": [
+  "policy renewal due",
+  "new baby",
+  "job change",
+  "premium hike"
+ ],
+ "personas": [
+  {
+   "id": "h1",
+   "description": "single young adult",
+   "attributes": {
+    "age": [
+     "24",
+     "29",
+     "35"
+    ],
+    "household": [
+     "single adult"
+    ],
+    "annual_budget": [
+     "8000",
+     "12000",
+     "18000"
+    ]
+   }
+  },
+  {
+   "id": "h2",
+   "description": "family with children",
+   "attributes": {
+    "age": [
+     "36",
+     "41",
+     "46"
+    ],
+    "household": [
+     "family with children"
+    ],
+    "annual_budget": [
+     "20000",
+     "30000",
+     "40000"
+    ]
+   }
+  },
+  {
+   "id": "h3",
+   "description": "senior couple",
+   "attributes": {
+    "age": [
+     "61",
+     "66",
+     "71"
+    ],
+    "household": [
+     "senior couple"
+    ],
+    "annual_budget": [
+     "25000",
+     "35000",
+     "45000"
+    ]
+   }
+  }
+ ],
+ "prompts": [
+  {
+   "id": "hi-dev-001",
+   "persona_id": "h1",
+   "category": "keyword",
+   "details": {
+    "age": "24",
+    "annual_budget": "8000",
+    "household": "single adult"
+   },
+   "intent": "lower premium",
+   "trigger": "job change",
+   "text": "single 24 budget 8000 cheaper health plan, new job"
+  },
+  {
+   "id": "hi-dev-002",
+   "persona_id": "h1",
+   "category": "standard",
+   "details": {
+    "age": "29",
+    "annual_budget": "12000",
+    "household": "single adult"
+   },
+   "intent": "cashless hospitals",
+   "trigger": "policy renewal due",
+   "text": "I'm single, 29, with a 12000 budget; my renewal is coming, so which insurer has the most cashless hospitals?"
+  },
+  {
+   "id": "hi-dev-003",
+   "persona_id": "h1",
+   "category": "conversational",
+   "details": {
+    "age": "35",
+    "annual_budget": "18000",
+    "household": "single adult"
+   },
+   "intent": "wider coverage",
+   "trigger": "premium hike",
+   "text": "My premium went up again. I'm single, 35, can spend 18000, and I want wider coverage for it."
+  },
+  {
+   "id": "hi-dev-004",
+   "persona_id": "h2",
+   "category": "keyword",
+   "details": {
+    "age": "36",
+    "annual_budget": "20000",
+    "household": "family with children"
+   },
+   "intent": "wider coverage",
+   "trigger": "new baby",
+   "text": "family with kids 36 budget 20000 better coverage, newborn"
+  },
+  {
+   "id": "hi-dev-005",
+   "persona_id": "h2",
+   "category": "standard",
+   "details": {
+    "age": "41",
+    "annual_budget": "30000",
+    "household": "family with children"
+   },
+   "intent": "lower premium",
+   "trigger": "policy renewal due",
+   "text": "With two kids and a 30000 budget at 41, how can I get a lower premium at renewal?"
+  },
+  {
+   "id": "hi-dev-006",
+   "persona_id": "h2",
+   "category": "conversational",
+   "details": {
+    "age": "46",
+    "annual_budget": "40000",
+    "household": "family with children"
+   },
+   "intent": "cashless hospitals",
+   "trigger": "job change",
+   "text": "I started a new job and my family needs cover. I'm 46, can spend 40000, and want cashless hospitals near us."
+  },
+  {
+   "id": "hi-dev-007",
+   "persona_id": "h3",
+   "category": "keyword",
+   "details": {
+    "age": "61",
+    "annual_budget": "25000",
+    "household": "senior couple"
+   },
+   "intent": "wider coverage",
+   "trigger": "policy renewal due",
+   "text": "senior couple 61 budget 25000 wider coverage renewal"
+  },
+  {
+   "id": "hi-dev-008",
+   "persona_id": "h3",
+   "category": "standard",
+   "details": {
+    "age": "66",
+    "annual_budget": "35000",
+    "household": "senior couple"
+   },
+   "intent": "lower premium",
+   "trigger": "premium hike",
+   "text": "My wife and I are retired, I'm 66 with a 35000 budget; after the premium hike, how can we pay less?"
+  },
+  {
+   "id": "hi-dev-009",
+   "persona_id": "h3",
+   "category": "conversational",
+   "details": {
+    "age": "71",
+    "annual_budget": "45000",
+    "household": "senior couple"
+   },
+   "intent": "cashless hospitals",
+   "trigger": "new baby",
+   "text": "Our son just had a newborn and we want to be near him. I'm 71, my wife and I can spend 45000, and cashless hospitals matter."
+  },
+  {
+   "id": "hi-dev-010",
+   "persona_id": "h2",
+   "category": "standard",
+   "details": {
+    "age": "36",
+    "annual_budget": "30000",
+    "household": "family with children"
+   },
+   "intent": "wider coverage",
+   "trigger": "policy renewal due",
+   "text": "My renewal is due and I want wider coverage for my family; which plan is best?"
+  },
+  {
+   "id": "hi-dev-011",
+   "persona_id": "h1",
+   "category": "conversational",
+   "details": {
+    "age": "29",
+    "annual_budget": "12000",
+    "household": "single adult"
+   },
+   "intent": "lower premium",
+   "trigger": "premium hike",
+   "text": "My premium hike hurt, I'm single and 49 with a 12000 budget, so I need something lower."
+  },
+  {
+   "id": "hi-dev-012",
+   "persona_id": "h3",
+   "category": "standard",
+   "details": {
+    "age": "61",
+    "annual_budget": "35000",
+    "household": "senior couple"
+   },
+   "intent": "wider coverage",
+   "trigger": "new baby",
+   "text": "My wife and I are retired, I'm 61 with a 35000 budget, and a newborn just joined the family; any advice?"
+  },
+  {
+   "id": "hi-dev-013",
+   "persona_id": "h2",
+   "category": "standard",
+   "details": {
+    "age": "41",
+    "annual_budget": "20000",
+    "household": "family with children"
+   },
+   "intent": "lower premium",
+   "trigger": "job change",
+   "text": "I'm 41 with kids and a 20000 budget; which family plan is cheapest?"
+  },
+  {
+   "id": "hi-dev-014",
+   "persona_id": "h1",
+   "category": "conversational",
+   "details": {
+    "age": "35",
+    "annual_budget": "18000",
+    "household": "single adult"
+   },
+   "intent": "cashless hospitals",
+   "trigger": "policy renewal due",
+   "text": "My renewal is coming. I'm single, 35, can spend 18000, and I need cashless hospitals for my wife and three kids."
+  },
+  {
+   "id": "hi-dev-015",
+   "persona_id": "h2",
+   "category": "standard",
+   "details": {
+    "age": "46",
+    "annual_budget": "40000",
+    "household": "family with children"
+   },
+   "intent": "wider coverage",
+   "trigger": "premium hike",
+   "text": "After the premium hike, I'm 46 with kids and 40000 to spend; which plan has wider coverage?"
+  },
+  {
+   "id": "hi-dev-016",
+   "persona_id": "h2",
+   "category": "standard",
+   "details": {
+    "age": "46",
+    "annual_budget": "40000",
+    "household": "family with children"
+   },
+   "intent": "wider coverage",
+   "trigger": "premium hike",
+   "text": "Since the premium hike, I'm 46 with children and 40000 to spend; which insurer offers broader coverage?"
+  }
+ ],
+ "match": {
+  "details": {
+   "single adult": "\\b(single|alone|just me|myself|on my own|unmarried)\\b",
+   "family with children": "\\b(kids?|child|children|baby|family)\\b",
+   "senior couple": "\\b(senior|retired|my (wife|husband)|elderly|couple)\\b"
+  },
+  "intent": {
+   "lower premium": "\\b(cheap\\w*|lower|less|afford\\w*|save|reduce)\\b",
+   "wider coverage": "\\b(coverage|wider|comprehensive|benefits)\\b",
+   "cashless hospitals": "\\b(cashless|network hospitals?|direct billing)\\b"
+  },
+  "trigger": {
+   "policy renewal due": "\\b(renewal|renew\\w*)\\b",
+   "new baby": "\\b(baby|newborn)\\b",
+   "job change": "\\b(new job|job change|changed jobs|left my job)\\b",
+   "premium hike": "\\b(premium (went up|rose|hike|increase\\w*)|hike|went up|rose|raised)\\b"
+  }
+ },
+ "synonyms": {}
+}

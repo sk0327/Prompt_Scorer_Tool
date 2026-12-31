@@ -1,0 +1,18 @@
+[
+ {
+  "prompt_id": "wealth-hol-005",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "wealth-hol-006",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "wealth-hol-007",
+  "check": "missing_intent"
+ },
+ {
+  "prompt_id": "wealth-hol-008",
+  "check": "contradiction"
+ }
+]

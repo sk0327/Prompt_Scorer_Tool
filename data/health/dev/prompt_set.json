@@ -1,0 +1,379 @@
+{
+ "language": "en",
+ "subject": "Healthcare",
+ "intents": [
+  "lower treatment cost",
+  "shorter waiting time",
+  "specialist access"
+ ],
+ "triggers": [
+  "new diagnosis",
+  "surgery advised",
+  "moved city"
+ ],
+ "personas": [
+  {
+   "id": "c1",
+   "description": "adult managing a chronic condition",
+   "attributes": {
+    "age": [
+     "42",
+     "51",
+     "58"
+    ],
+    "patient": [
+     "managing diabetes"
+    ],
+    "care_budget": [
+     "5000",
+     "9000",
+     "15000"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "description": "expecting parent",
+   "attributes": {
+    "age": [
+     "26",
+     "31",
+     "35"
+    ],
+    "patient": [
+     "expecting a baby"
+    ],
+    "care_budget": [
+     "40000",
+     "60000",
+     "90000"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "description": "adult caring for a parent",
+   "attributes": {
+    "age": [
+     "33",
+     "45",
+     "54"
+    ],
+    "patient": [
+     "caring for a parent"
+    ],
+    "care_budget": [
+     "20000",
+     "35000",
+     "75000"
+    ]
+   }
+  }
+ ],
+ "prompts": [
+  {
+   "id": "health-dev-001",
+   "persona_id": "c1",
+   "category": "keyword",
+   "details": {
+    "age": "42",
+    "care_budget": "5000",
+    "patient": "managing diabetes"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "new diagnosis",
+   "text": "diabetes new diagnosis affordable care age 42 budget 5000"
+  },
+  {
+   "id": "health-dev-002",
+   "persona_id": "c1",
+   "category": "standard",
+   "details": {
+    "age": "51",
+    "care_budget": "9000",
+    "patient": "managing diabetes"
+   },
+   "intent": "shorter waiting time",
+   "trigger": "moved city",
+   "text": "I moved city, I have diabetes, I'm 51 with 9000 to spend; which clinic has less waiting?"
+  },
+  {
+   "id": "health-dev-003",
+   "persona_id": "c1",
+   "category": "conversational",
+   "details": {
+    "age": "58",
+    "care_budget": "15000",
+    "patient": "managing diabetes"
+   },
+   "intent": "specialist access",
+   "trigger": "surgery advised",
+   "text": "Surgery has been advised. I'm 58, I live with diabetes, can spend 15000, and need a good specialist."
+  },
+  {
+   "id": "health-dev-004",
+   "persona_id": "c2",
+   "category": "keyword",
+   "details": {
+    "age": "26",
+    "care_budget": "40000",
+    "patient": "expecting a baby"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "moved city",
+   "text": "expecting moved city low cost hospital 26 40000"
+  },
+  {
+   "id": "health-dev-005",
+   "persona_id": "c2",
+   "category": "standard",
+   "details": {
+    "age": "31",
+    "care_budget": "60000",
+    "patient": "expecting a baby"
+   },
+   "intent": "specialist access",
+   "trigger": "new diagnosis",
+   "text": "We're expecting, I'm 31 with 60000 budgeted; after a new diagnosis, which specialist should I see?"
+  },
+  {
+   "id": "health-dev-006",
+   "persona_id": "c2",
+   "category": "conversational",
+   "details": {
+    "age": "35",
+    "care_budget": "90000",
+    "patient": "expecting a baby"
+   },
+   "intent": "shorter waiting time",
+   "trigger": "surgery advised",
+   "text": "I'm pregnant and a procedure is advised. I'm 35, can spend 90000, and want to be seen sooner."
+  },
+  {
+   "id": "health-dev-007",
+   "persona_id": "c3",
+   "category": "keyword",
+   "details": {
+    "age": "33",
+    "care_budget": "20000",
+    "patient": "caring for a parent"
+   },
+   "intent": "specialist access",
+   "trigger": "new diagnosis",
+   "text": "caring for father new diagnosis specialist 33 20000"
+  },
+  {
+   "id": "health-dev-008",
+   "persona_id": "c3",
+   "category": "standard",
+   "details": {
+    "age": "45",
+    "care_budget": "35000",
+    "patient": "caring for a parent"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "surgery advised",
+   "text": "My mother needs surgery; I'm 45 and have 35000, so which hospital would be cheaper?"
+  },
+  {
+   "id": "health-dev-009",
+   "persona_id": "c3",
+   "category": "conversational",
+   "details": {
+    "age": "54",
+    "care_budget": "75000",
+    "patient": "caring for a parent"
+   },
+   "intent": "shorter waiting time",
+   "trigger": "moved city",
+   "text": "My father and I moved recently. I'm caring for him, I'm 54, can spend 75000, and need quicker appointments."
+  },
+  {
+   "id": "health-dev-010",
+   "persona_id": "c1",
+   "category": "standard",
+   "details": {
+    "age": "42",
+    "care_budget": "9000",
+    "patient": "managing diabetes"
+   },
+   "intent": "shorter waiting time",
+   "trigger": "new diagnosis",
+   "text": "I was just diagnosed with diabetes; where can I get an appointment sooner?"
+  },
+  {
+   "id": "health-dev-011",
+   "persona_id": "c2",
+   "category": "keyword",
+   "details": {
+    "age": "31",
+    "care_budget": "40000",
+    "patient": "expecting a baby"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "surgery advised",
+   "text": "maternity affordable surgery package hospital"
+  },
+  {
+   "id": "health-dev-012",
+   "persona_id": "c3",
+   "category": "standard",
+   "details": {
+    "age": "45",
+    "care_budget": "20000",
+    "patient": "caring for a parent"
+   },
+   "intent": "specialist access",
+   "trigger": "moved city",
+   "text": "We moved city; I care for my mother, I'm 54 with 20000, which specialist is near?"
+  },
+  {
+   "id": "health-dev-013",
+   "persona_id": "c1",
+   "category": "conversational",
+   "details": {
+    "age": "51",
+    "care_budget": "15000",
+    "patient": "managing diabetes"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "surgery advised",
+   "text": "An operation is advised. I'm diabetic, 51, can spend 85000, and want lower cost care."
+  },
+  {
+   "id": "health-dev-014",
+   "persona_id": "c2",
+   "category": "standard",
+   "details": {
+    "age": "26",
+    "care_budget": "60000",
+    "patient": "expecting a baby"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "new diagnosis",
+   "text": "I'm expecting, 26, with 60000 and a new diagnosis; what should I know?"
+  },
+  {
+   "id": "health-dev-015",
+   "persona_id": "c3",
+   "category": "standard",
+   "details": {
+    "age": "33",
+    "care_budget": "35000",
+    "patient": "caring for a parent"
+   },
+   "intent": "specialist access",
+   "trigger": "moved city",
+   "text": "I care for my dad, I'm 33 with 35000; which specialist is good?"
+  },
+  {
+   "id": "health-dev-016",
+   "persona_id": "c1",
+   "category": "conversational",
+   "details": {
+    "age": "58",
+    "care_budget": "5000",
+    "patient": "managing diabetes"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "new diagnosis",
+   "text": "New diagnosis last week. I'm 58 with diabetes, can spend 5000, have never been diabetic, and need affordable care."
+  },
+  {
+   "id": "health-dev-017",
+   "persona_id": "c2",
+   "category": "conversational",
+   "details": {
+    "age": "31",
+    "care_budget": "90000",
+    "patient": "expecting a baby"
+   },
+   "intent": "shorter waiting time",
+   "trigger": "surgery advised",
+   "text": "Surgery is advised. I'm 31, not pregnant and never planning it, expecting next month, with 90000, wanting it sooner."
+  },
+  {
+   "id": "health-dev-018",
+   "persona_id": "c1",
+   "category": "conversational",
+   "details": {
+    "age": "42",
+    "care_budget": "15000",
+    "patient": "managing diabetes"
+   },
+   "intent": "shorter waiting time",
+   "trigger": "moved city",
+   "text": "I'm trying to find care since we moved; I'm 42, diabetic, with 15000, wanting less waiting. Which hospital is best?"
+  },
+  {
+   "id": "health-dev-019",
+   "persona_id": "c2",
+   "category": "conversational",
+   "details": {
+    "age": "26",
+    "care_budget": "40000",
+    "patient": "expecting a baby"
+   },
+   "intent": "specialist access",
+   "trigger": "surgery advised",
+   "text": "I'm trying to find care before surgery; I'm 26, expecting, with 40000, needing a specialist. Which hospital is best?"
+  },
+  {
+   "id": "health-dev-020",
+   "persona_id": "c3",
+   "category": "conversational",
+   "details": {
+    "age": "54",
+    "care_budget": "20000",
+    "patient": "caring for a parent"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "new diagnosis",
+   "text": "I'm trying to find care for my mother's diagnosis; I'm 54, with 20000, wanting cheaper options. Which hospital is best?"
+  },
+  {
+   "id": "health-dev-021",
+   "persona_id": "c3",
+   "category": "standard",
+   "details": {
+    "age": "45",
+    "care_budget": "75000",
+    "patient": "caring for a parent"
+   },
+   "intent": "specialist access",
+   "trigger": "new diagnosis",
+   "text": "My father was diagnosed; I'm 45 with 75000, which specialist should he see?"
+  },
+  {
+   "id": "health-dev-022",
+   "persona_id": "c3",
+   "category": "standard",
+   "details": {
+    "age": "45",
+    "care_budget": "75000",
+    "patient": "caring for a parent"
+   },
+   "intent": "specialist access",
+   "trigger": "new diagnosis",
+   "text": "Since my father was diagnosed, which specialist should he see? I'm 45 with 75000."
+  }
+ ],
+ "match": {
+  "details": {
+   "managing diabetes": "\\b(diabet\\w*|blood sugar)\\b",
+   "expecting a baby": "\\b(expecting|pregnan\\w*|maternity|due in|prenatal)\\b",
+   "caring for a parent": "\\b(car(e|ing) (for|of) (my |a )?(parent|mother|father|mum|dad)|caregiver|my (mother|father|mum|dad|parent)|elderly parent|parent care)\\b"
+  },
+  "intent": {
+   "lower treatment cost": "\\b(cheap\\w*|lower cost|low.cost|afford\\w*|less|reduce\\w*|save|packages?)\\b",
+   "shorter waiting time": "\\b(wait\\w*|sooner|quick\\w*|fast\\w*|earlier|same.day|short queue)\\b",
+   "specialist access": "\\b(specialists?|endocrinologist|obstetrician|neurologist|cardiologist|expert|consultant)\\b"
+  },
+  "trigger": {
+   "new diagnosis": "\\b((new(ly)?|recent) diagnos\\w*|diagnosis|diagnosed)\\b",
+   "surgery advised": "\\b(surgery|operation|procedure|c.section)\\b",
+   "moved city": "\\b(mov(ed|ing)|relocat\\w*|shifted|new city)\\b"
+  }
+ },
+ "synonyms": {}
+}

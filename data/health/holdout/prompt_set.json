@@ -1,0 +1,197 @@
+{
+ "language": "en",
+ "subject": "Healthcare",
+ "intents": [
+  "lower treatment cost",
+  "shorter waiting time",
+  "specialist access"
+ ],
+ "triggers": [
+  "new diagnosis",
+  "surgery advised",
+  "moved city"
+ ],
+ "personas": [
+  {
+   "id": "c1",
+   "description": "adult managing a chronic condition",
+   "attributes": {
+    "age": [
+     "42",
+     "51",
+     "58"
+    ],
+    "patient": [
+     "managing diabetes"
+    ],
+    "care_budget": [
+     "5000",
+     "9000",
+     "15000"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "description": "expecting parent",
+   "attributes": {
+    "age": [
+     "26",
+     "31",
+     "35"
+    ],
+    "patient": [
+     "expecting a baby"
+    ],
+    "care_budget": [
+     "40000",
+     "60000",
+     "90000"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "description": "adult caring for a parent",
+   "attributes": {
+    "age": [
+     "33",
+     "45",
+     "54"
+    ],
+    "patient": [
+     "caring for a parent"
+    ],
+    "care_budget": [
+     "20000",
+     "35000",
+     "75000"
+    ]
+   }
+  }
+ ],
+ "prompts": [
+  {
+   "id": "health-hol-001",
+   "persona_id": "c1",
+   "category": "keyword",
+   "details": {
+    "age": "51",
+    "care_budget": "5000",
+    "patient": "managing diabetes"
+   },
+   "intent": "shorter waiting time",
+   "trigger": "new diagnosis",
+   "text": "diabetes diagnosed quicker appointment age 51 budget 5000"
+  },
+  {
+   "id": "health-hol-002",
+   "persona_id": "c2",
+   "category": "standard",
+   "details": {
+    "age": "35",
+    "care_budget": "60000",
+    "patient": "expecting a baby"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "surgery advised",
+   "text": "I'm pregnant, 35, with 60000, and surgery is advised; which hospital is cheaper?"
+  },
+  {
+   "id": "health-hol-003",
+   "persona_id": "c3",
+   "category": "conversational",
+   "details": {
+    "age": "33",
+    "care_budget": "75000",
+    "patient": "caring for a parent"
+   },
+   "intent": "specialist access",
+   "trigger": "moved city",
+   "text": "We moved last month. I look after my mother, I'm 33, have 75000, and need a cardiologist."
+  },
+  {
+   "id": "health-hol-004",
+   "persona_id": "c1",
+   "category": "keyword",
+   "details": {
+    "age": "58",
+    "care_budget": "9000",
+    "patient": "managing diabetes"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "moved city",
+   "text": "moved city diabetes affordable clinic 58 9000"
+  },
+  {
+   "id": "health-hol-005",
+   "persona_id": "c2",
+   "category": "standard",
+   "details": {
+    "age": "31",
+    "care_budget": "40000",
+    "patient": "expecting a baby"
+   },
+   "intent": "specialist access",
+   "trigger": "new diagnosis",
+   "text": "After a new diagnosis, which obstetrician should I go and see?"
+  },
+  {
+   "id": "health-hol-006",
+   "persona_id": "c3",
+   "category": "standard",
+   "details": {
+    "age": "54",
+    "care_budget": "20000",
+    "patient": "caring for a parent"
+   },
+   "intent": "shorter waiting time",
+   "trigger": "surgery advised",
+   "text": "My father needs an operation; I'm 45 with 20000, who can see him sooner?"
+  },
+  {
+   "id": "health-hol-007",
+   "persona_id": "c1",
+   "category": "standard",
+   "details": {
+    "age": "42",
+    "care_budget": "15000",
+    "patient": "managing diabetes"
+   },
+   "intent": "specialist access",
+   "trigger": "surgery advised",
+   "text": "I'm diabetic, 42, with 15000; which specialist is a good choice?"
+  },
+  {
+   "id": "health-hol-008",
+   "persona_id": "c2",
+   "category": "conversational",
+   "details": {
+    "age": "26",
+    "care_budget": "90000",
+    "patient": "expecting a baby"
+   },
+   "intent": "lower treatment cost",
+   "trigger": "new diagnosis",
+   "text": "I was diagnosed recently. I'm 26, pregnant, have 90000, no money at all to spend, and want cheaper care."
+  }
+ ],
+ "match": {
+  "details": {
+   "managing diabetes": "\\b(diabet\\w*|blood sugar)\\b",
+   "expecting a baby": "\\b(expecting|pregnan\\w*|maternity|due in|prenatal)\\b",
+   "caring for a parent": "\\b(car(e|ing) (for|of) (my |a )?(parent|mother|father|mum|dad)|caregiver|my (mother|father|mum|dad|parent)|elderly parent|parent care)\\b"
+  },
+  "intent": {
+   "lower treatment cost": "\\b(cheap\\w*|lower cost|low.cost|afford\\w*|less|reduce\\w*|save|packages?)\\b",
+   "shorter waiting time": "\\b(wait\\w*|sooner|quick\\w*|fast\\w*|earlier|same.day|short queue)\\b",
+   "specialist access": "\\b(specialists?|endocrinologist|obstetrician|neurologist|cardiologist|expert|consultant)\\b"
+  },
+  "trigger": {
+   "new diagnosis": "\\b((new(ly)?|recent) diagnos\\w*|diagnosis|diagnosed)\\b",
+   "surgery advised": "\\b(surgery|operation|procedure|c.section)\\b",
+   "moved city": "\\b(mov(ed|ing)|relocat\\w*|shifted|new city)\\b"
+  }
+ },
+ "synonyms": {}
+}

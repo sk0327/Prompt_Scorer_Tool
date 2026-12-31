@@ -1,0 +1,80 @@
+{
+ "code": "health",
+ "subject": "Healthcare",
+ "money": "care_budget",
+ "profile": "patient",
+ "intents": [
+  "lower treatment cost",
+  "shorter waiting time",
+  "specialist access"
+ ],
+ "triggers": [
+  "new diagnosis",
+  "surgery advised",
+  "moved city"
+ ],
+ "personas": [
+  {
+   "id": "c1",
+   "description": "adult managing a chronic condition",
+   "profile_value": "managing diabetes",
+   "ages": [
+    42,
+    51,
+    58
+   ],
+   "money": [
+    5000,
+    9000,
+    15000
+   ]
+  },
+  {
+   "id": "c2",
+   "description": "expecting parent",
+   "profile_value": "expecting a baby",
+   "ages": [
+    26,
+    31,
+    35
+   ],
+   "money": [
+    40000,
+    60000,
+    90000
+   ]
+  },
+  {
+   "id": "c3",
+   "description": "adult caring for a parent",
+   "profile_value": "caring for a parent",
+   "ages": [
+    33,
+    45,
+    54
+   ],
+   "money": [
+    20000,
+    35000,
+    75000
+   ]
+  }
+ ],
+ "match": {
+  "details": {
+   "managing diabetes": "\\b(diabet\\w*|blood sugar)\\b",
+   "expecting a baby": "\\b(expecting|pregnan\\w*|maternity|due in|prenatal)\\b",
+   "caring for a parent": "\\b(car(e|ing) (for|of) (my |a )?(parent|mother|father|mum|dad)|caregiver|my (mother|father|mum|dad|parent)|elderly parent|parent care)\\b"
+  },
+  "intent": {
+   "lower treatment cost": "\\b(cheap\\w*|lower cost|low.cost|afford\\w*|less|reduce\\w*|save|packages?)\\b",
+   "shorter waiting time": "\\b(wait\\w*|sooner|quick\\w*|fast\\w*|earlier|same.day|short queue)\\b",
+   "specialist access": "\\b(specialists?|endocrinologist|obstetrician|neurologist|cardiologist|expert|consultant)\\b"
+  },
+  "trigger": {
+   "new diagnosis": "\\b((new(ly)?|recent) diagnos\\w*|diagnosis|diagnosed)\\b",
+   "surgery advised": "\\b(surgery|operation|procedure|c.section)\\b",
+   "moved city": "\\b(mov(ed|ing)|relocat\\w*|shifted|new city)\\b"
+  }
+ }
+}

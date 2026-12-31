@@ -1,0 +1,9 @@
+﻿id,domain,persona,type,employees,monthly_spend,company,intent,trigger,planted_fault,prompt
+cloud-hol-001,Enterprise cloud,IT head at a retail chain,keyword,600,5000,retail chain,stronger security,security incident,,retail breach stronger security cloud 600 staff 5000
+cloud-hol-002,Enterprise cloud,operations lead at a logistics firm,standard,320,3000,logistics firm,lower software cost,contract renewal,,"Our freight contract ends soon; 320 staff on 3000, who can cost us less?"
+cloud-hol-003,Enterprise cloud,founder of a fintech startup,conversational,45,2500,fintech startup,easier integration,rapid growth,,"Our startup is scaling fast. We're 45 people, spend 2500, and need clean API integration."
+cloud-hol-004,Enterprise cloud,IT head at a retail chain,keyword,400,12000,retail chain,lower software cost,rapid growth,,retail growth lower cloud cost 400 staff 12000
+cloud-hol-005,Enterprise cloud,operations lead at a logistics firm,standard,120,4500,logistics firm,stronger security,security incident,missing_detail,"After a ransomware scare at our warehouse, what protects us?"
+cloud-hol-006,Enterprise cloud,founder of a fintech startup,standard,80,2000,fintech startup,lower software cost,contract renewal,wrong_detail,"Renewal time; our fintech has 30 people on 2000, which is cheaper?"
+cloud-hol-007,Enterprise cloud,IT head at a retail chain,standard,250,8000,retail chain,easier integration,rapid growth,missing_trigger,Our retail chain has 250 staff on 8000; what integrates well?
+cloud-hol-008,Enterprise cloud,operations lead at a logistics firm,conversational,180,3000,logistics firm,lower software cost,contract renewal,contradiction,"Contract renewal is here. We're logistics, 180 staff, pay 3000, never signed any contract, and want savings."

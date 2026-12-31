@@ -1,0 +1,32 @@
+[
+ {
+  "prompt_id": "hi-dev-010",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "hi-dev-011",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "hi-dev-012",
+  "check": "missing_intent"
+ },
+ {
+  "prompt_id": "hi-dev-013",
+  "check": "missing_trigger"
+ },
+ {
+  "prompt_id": "hi-dev-014",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "hi-dev-015",
+  "check": "similarity",
+  "partner": "hi-dev-016"
+ },
+ {
+  "prompt_id": "hi-dev-016",
+  "check": "similarity",
+  "partner": "hi-dev-015"
+ }
+]

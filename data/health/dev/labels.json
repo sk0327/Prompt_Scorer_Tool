@@ -1,0 +1,56 @@
+[
+ {
+  "prompt_id": "health-dev-010",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "health-dev-011",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "health-dev-012",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "health-dev-013",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "health-dev-014",
+  "check": "missing_intent"
+ },
+ {
+  "prompt_id": "health-dev-015",
+  "check": "missing_trigger"
+ },
+ {
+  "prompt_id": "health-dev-016",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "health-dev-017",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "health-dev-018",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "health-dev-019",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "health-dev-020",
+  "check": "repetition"
+ },
+ {
+  "prompt_id": "health-dev-021",
+  "check": "similarity",
+  "partner": "health-dev-022"
+ },
+ {
+  "prompt_id": "health-dev-022",
+  "check": "similarity",
+  "partner": "health-dev-021"
+ }
+]

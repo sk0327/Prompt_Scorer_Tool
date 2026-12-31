@@ -1,0 +1,197 @@
+{
+ "language": "en",
+ "subject": "FMCG groceries",
+ "intents": [
+  "better value",
+  "healthier ingredients",
+  "reliable availability"
+ ],
+ "triggers": [
+  "price rise",
+  "out of stock",
+  "health advice"
+ ],
+ "personas": [
+  {
+   "id": "f1",
+   "description": "parent of a toddler",
+   "attributes": {
+    "age": [
+     "27",
+     "32",
+     "36"
+    ],
+    "shopper": [
+     "parent of a toddler"
+    ],
+    "grocery_budget": [
+     "6000",
+     "8000",
+     "11000"
+    ]
+   }
+  },
+  {
+   "id": "f2",
+   "description": "fitness-focused adult",
+   "attributes": {
+    "age": [
+     "22",
+     "29",
+     "38"
+    ],
+    "shopper": [
+     "gym goer"
+    ],
+    "grocery_budget": [
+     "4000",
+     "7000",
+     "9000"
+    ]
+   }
+  },
+  {
+   "id": "f3",
+   "description": "shopper for a joint family",
+   "attributes": {
+    "age": [
+     "41",
+     "48",
+     "55"
+    ],
+    "shopper": [
+     "joint family shopper"
+    ],
+    "grocery_budget": [
+     "15000",
+     "18000",
+     "25000"
+    ]
+   }
+  }
+ ],
+ "prompts": [
+  {
+   "id": "fmcg-hol-001",
+   "persona_id": "f1",
+   "category": "keyword",
+   "details": {
+    "age": "32",
+    "grocery_budget": "11000",
+    "shopper": "parent of a toddler"
+   },
+   "intent": "better value",
+   "trigger": "out of stock",
+   "text": "toddler food out of stock cheaper option 32 11000"
+  },
+  {
+   "id": "fmcg-hol-002",
+   "persona_id": "f2",
+   "category": "standard",
+   "details": {
+    "age": "22",
+    "grocery_budget": "7000",
+    "shopper": "gym goer"
+   },
+   "intent": "reliable availability",
+   "trigger": "out of stock",
+   "text": "My gym snacks are sold out; I'm 22 with 7000, which seller has them available?"
+  },
+  {
+   "id": "fmcg-hol-003",
+   "persona_id": "f3",
+   "category": "conversational",
+   "details": {
+    "age": "41",
+    "grocery_budget": "18000",
+    "shopper": "joint family shopper"
+   },
+   "intent": "healthier ingredients",
+   "trigger": "health advice",
+   "text": "Our dietitian advised a change. I shop for a big family, I'm 41, spend 18000, and want natural food."
+  },
+  {
+   "id": "fmcg-hol-004",
+   "persona_id": "f2",
+   "category": "keyword",
+   "details": {
+    "age": "38",
+    "grocery_budget": "4000",
+    "shopper": "gym goer"
+   },
+   "intent": "better value",
+   "trigger": "price rise",
+   "text": "protein price hike best deal gym 38 4000"
+  },
+  {
+   "id": "fmcg-hol-005",
+   "persona_id": "f1",
+   "category": "standard",
+   "details": {
+    "age": "36",
+    "grocery_budget": "8000",
+    "shopper": "parent of a toddler"
+   },
+   "intent": "healthier ingredients",
+   "trigger": "health advice",
+   "text": "Our doctor advised it; which healthy cereal suits my toddler?"
+  },
+  {
+   "id": "fmcg-hol-006",
+   "persona_id": "f3",
+   "category": "standard",
+   "details": {
+    "age": "55",
+    "grocery_budget": "15000",
+    "shopper": "joint family shopper"
+   },
+   "intent": "better value",
+   "trigger": "price rise",
+   "text": "Prices went up; I'm 25, shop for a joint family on 15000, what's cheaper?"
+  },
+  {
+   "id": "fmcg-hol-007",
+   "persona_id": "f2",
+   "category": "standard",
+   "details": {
+    "age": "29",
+    "grocery_budget": "9000",
+    "shopper": "gym goer"
+   },
+   "intent": "healthier ingredients",
+   "trigger": "health advice",
+   "text": "I'm 29, a gym regular with 9000, and my nutritionist advised something; any view?"
+  },
+  {
+   "id": "fmcg-hol-008",
+   "persona_id": "f1",
+   "category": "conversational",
+   "details": {
+    "age": "27",
+    "grocery_budget": "6000",
+    "shopper": "parent of a toddler"
+   },
+   "intent": "reliable availability",
+   "trigger": "out of stock",
+   "text": "It's sold out again. I'm 27 with a toddler, spend 6000, never buy groceries, and need it in stock."
+  }
+ ],
+ "match": {
+  "details": {
+   "parent of a toddler": "\\b(toddler|little one|2.year.old|parent of|my (son|daughter|kid|child))\\b",
+   "gym goer": "\\b(gym|fitness|work(ing)? out|workouts?|training|protein)\\b",
+   "joint family shopper": "\\b(joint family|large family|big family|family of (six|seven|eight)|household of)\\b"
+  },
+  "intent": {
+   "better value": "\\b(value|cheap\\w*|save|saving|deals?|less|offers?|afford\\w*)\\b",
+   "healthier ingredients": "\\b(health\\w*|natural|no added sugar|low sugar|preservative.free|organic|clean ingredients|nutritious)\\b",
+   "reliable availability": "\\b(in stock|available|availability|reliabl\\w*|regular supply|deliver\\w*|always (get|find))\\b"
+  },
+  "trigger": {
+   "price rise": "\\b(price (rise|rose|hike|went up|increase\\w*)|went up|got (costlier|expensive)|costlier)\\b",
+   "out of stock": "\\b(out of stock|sold out|unavailable|empty shelves|keeps running out)\\b",
+   "health advice": "\\b(doctor|dietitian|nutritionist|paediatrician|health advice|advised)\\b"
+  }
+ },
+ "synonyms": {}
+}

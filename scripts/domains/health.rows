@@ -1,0 +1,30 @@
+dev|c1|k|42|5000|0|0||diabetes new diagnosis affordable care age 42 budget 5000
+dev|c1|s|51|9000|1|2||I moved city, I have diabetes, I'm 51 with 9000 to spend; which clinic has less waiting?
+dev|c1|c|58|15000|2|1||Surgery has been advised. I'm 58, I live with diabetes, can spend 15000, and need a good specialist.
+dev|c2|k|26|40000|0|2||expecting moved city low cost hospital 26 40000
+dev|c2|s|31|60000|2|0||We're expecting, I'm 31 with 60000 budgeted; after a new diagnosis, which specialist should I see?
+dev|c2|c|35|90000|1|1||I'm pregnant and a procedure is advised. I'm 35, can spend 90000, and want to be seen sooner.
+dev|c3|k|33|20000|2|0||caring for father new diagnosis specialist 33 20000
+dev|c3|s|45|35000|0|1||My mother needs surgery; I'm 45 and have 35000, so which hospital would be cheaper?
+dev|c3|c|54|75000|1|2||My father and I moved recently. I'm caring for him, I'm 54, can spend 75000, and need quicker appointments.
+dev|c1|s|42|9000|1|0|missing_detail|I was just diagnosed with diabetes; where can I get an appointment sooner?
+dev|c2|k|31|40000|0|1|missing_detail|maternity affordable surgery package hospital
+dev|c3|s|45|20000|2|2|wrong_detail|We moved city; I care for my mother, I'm 54 with 20000, which specialist is near?
+dev|c1|c|51|15000|0|1|wrong_detail|An operation is advised. I'm diabetic, 51, can spend 85000, and want lower cost care.
+dev|c2|s|26|60000|0|0|missing_intent|I'm expecting, 26, with 60000 and a new diagnosis; what should I know?
+dev|c3|s|33|35000|2|2|missing_trigger|I care for my dad, I'm 33 with 35000; which specialist is good?
+dev|c1|c|58|5000|0|0|contradiction|New diagnosis last week. I'm 58 with diabetes, can spend 5000, have never been diabetic, and need affordable care.
+dev|c2|c|31|90000|1|1|contradiction|Surgery is advised. I'm 31, not pregnant and never planning it, expecting next month, with 90000, wanting it sooner.
+dev|c1|c|42|15000|1|2|repetition|I'm trying to find care since we moved; I'm 42, diabetic, with 15000, wanting less waiting. Which hospital is best?
+dev|c2|c|26|40000|2|1|repetition|I'm trying to find care before surgery; I'm 26, expecting, with 40000, needing a specialist. Which hospital is best?
+dev|c3|c|54|20000|0|0|repetition|I'm trying to find care for my mother's diagnosis; I'm 54, with 20000, wanting cheaper options. Which hospital is best?
+dev|c3|s|45|75000|2|0|similarity|My father was diagnosed; I'm 45 with 75000, which specialist should he see?
+dev|c3|s|45|75000|2|0|similarity|Since my father was diagnosed, which specialist should he see? I'm 45 with 75000.
+holdout|c1|k|51|5000|1|0||diabetes diagnosed quicker appointment age 51 budget 5000
+holdout|c2|s|35|60000|0|1||I'm pregnant, 35, with 60000, and surgery is advised; which hospital is cheaper?
+holdout|c3|c|33|75000|2|2||We moved last month. I look after my mother, I'm 33, have 75000, and need a cardiologist.
+holdout|c1|k|58|9000|0|2||moved city diabetes affordable clinic 58 9000
+holdout|c2|s|31|40000|2|0|missing_detail|After a new diagnosis, which obstetrician should I go and see?
+holdout|c3|s|54|20000|1|1|wrong_detail|My father needs an operation; I'm 45 with 20000, who can see him sooner?
+holdout|c1|s|42|15000|2|1|missing_trigger|I'm diabetic, 42, with 15000; which specialist is a good choice?
+holdout|c2|c|26|90000|0|0|contradiction|I was diagnosed recently. I'm 26, pregnant, have 90000, no money at all to spend, and want cheaper care.

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-quality-scorer"
+version = "1.0.0"
+description = "Scores sets of generated prompts and explains each problem"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2,<3"]
+
+[project.optional-dependencies]
+web = ["flask>=3.0,<4", "gunicorn>=22"]
+model = ["sentence-transformers>=3"]
+test = ["pytest", "flask>=3.0,<4"]
+
+[project.scripts]
+pqs = "pqs.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pqs = ["thresholds.json"]

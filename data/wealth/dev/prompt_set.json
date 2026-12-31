@@ -1,0 +1,379 @@
+{
+ "language": "en",
+ "subject": "Wealth management",
+ "intents": [
+  "higher returns",
+  "lower risk",
+  "lower fees"
+ ],
+ "triggers": [
+  "salary hike",
+  "market fall",
+  "retirement nearing"
+ ],
+ "personas": [
+  {
+   "id": "w1",
+   "description": "first-time investor",
+   "attributes": {
+    "age": [
+     "23",
+     "26",
+     "29"
+    ],
+    "investor": [
+     "first-time investor"
+    ],
+    "monthly_investment": [
+     "2000",
+     "5000",
+     "8000"
+    ]
+   }
+  },
+  {
+   "id": "w2",
+   "description": "mid-career family planner",
+   "attributes": {
+    "age": [
+     "34",
+     "39",
+     "44"
+    ],
+    "investor": [
+     "planning for children"
+    ],
+    "monthly_investment": [
+     "15000",
+     "25000",
+     "40000"
+    ]
+   }
+  },
+  {
+   "id": "w3",
+   "description": "pre-retiree",
+   "attributes": {
+    "age": [
+     "54",
+     "57",
+     "59"
+    ],
+    "investor": [
+     "near retirement"
+    ],
+    "monthly_investment": [
+     "30000",
+     "50000",
+     "75000"
+    ]
+   }
+  }
+ ],
+ "prompts": [
+  {
+   "id": "wealth-dev-001",
+   "persona_id": "w1",
+   "category": "keyword",
+   "details": {
+    "age": "23",
+    "monthly_investment": "2000",
+    "investor": "first-time investor"
+   },
+   "intent": "higher returns",
+   "trigger": "salary hike",
+   "text": "beginner investor salary hike higher returns 23 2000"
+  },
+  {
+   "id": "wealth-dev-002",
+   "persona_id": "w1",
+   "category": "standard",
+   "details": {
+    "age": "26",
+    "monthly_investment": "5000",
+    "investor": "first-time investor"
+   },
+   "intent": "lower risk",
+   "trigger": "market fall",
+   "text": "I'm new to investing, 26, with 5000 monthly; since markets fell, what is a low-risk choice?"
+  },
+  {
+   "id": "wealth-dev-003",
+   "persona_id": "w1",
+   "category": "conversational",
+   "details": {
+    "age": "29",
+    "monthly_investment": "8000",
+    "investor": "first-time investor"
+   },
+   "intent": "lower fees",
+   "trigger": "salary hike",
+   "text": "I just got a raise. I'm a first-time investor, 29, can put in 8000, and want low fees."
+  },
+  {
+   "id": "wealth-dev-004",
+   "persona_id": "w2",
+   "category": "keyword",
+   "details": {
+    "age": "34",
+    "monthly_investment": "15000",
+    "investor": "planning for children"
+   },
+   "intent": "lower risk",
+   "trigger": "market fall",
+   "text": "family investing market crash safer funds 34 15000"
+  },
+  {
+   "id": "wealth-dev-005",
+   "persona_id": "w2",
+   "category": "standard",
+   "details": {
+    "age": "39",
+    "monthly_investment": "25000",
+    "investor": "planning for children"
+   },
+   "intent": "higher returns",
+   "trigger": "salary hike",
+   "text": "With two kids, at 39, after a salary hike, where can 25000 a month get better returns?"
+  },
+  {
+   "id": "wealth-dev-006",
+   "persona_id": "w2",
+   "category": "conversational",
+   "details": {
+    "age": "44",
+    "monthly_investment": "40000",
+    "investor": "planning for children"
+   },
+   "intent": "lower fees",
+   "trigger": "market fall",
+   "text": "The market dropped and I'm checking costs. I'm 44, saving 40000 for my daughter, and want lower fees."
+  },
+  {
+   "id": "wealth-dev-007",
+   "persona_id": "w3",
+   "category": "keyword",
+   "details": {
+    "age": "54",
+    "monthly_investment": "30000",
+    "investor": "near retirement"
+   },
+   "intent": "lower risk",
+   "trigger": "retirement nearing",
+   "text": "near retirement low risk plan 54 invest 30000"
+  },
+  {
+   "id": "wealth-dev-008",
+   "persona_id": "w3",
+   "category": "standard",
+   "details": {
+    "age": "57",
+    "monthly_investment": "50000",
+    "investor": "near retirement"
+   },
+   "intent": "lower fees",
+   "trigger": "retirement nearing",
+   "text": "Retirement is close; I'm 57 investing 50000 monthly, so which advisor charges lower fees?"
+  },
+  {
+   "id": "wealth-dev-009",
+   "persona_id": "w3",
+   "category": "conversational",
+   "details": {
+    "age": "59",
+    "monthly_investment": "75000",
+    "investor": "near retirement"
+   },
+   "intent": "higher returns",
+   "trigger": "market fall",
+   "text": "Markets crashed just before I retire. I'm 59, invest 75000, and still need decent returns."
+  },
+  {
+   "id": "wealth-dev-010",
+   "persona_id": "w1",
+   "category": "standard",
+   "details": {
+    "age": "26",
+    "monthly_investment": "2000",
+    "investor": "first-time investor"
+   },
+   "intent": "higher returns",
+   "trigger": "salary hike",
+   "text": "I got a raise and I'm just starting out; which fund gives good returns?"
+  },
+  {
+   "id": "wealth-dev-011",
+   "persona_id": "w2",
+   "category": "keyword",
+   "details": {
+    "age": "39",
+    "monthly_investment": "15000",
+    "investor": "planning for children"
+   },
+   "intent": "lower risk",
+   "trigger": "market fall",
+   "text": "market fall safe funds for children"
+  },
+  {
+   "id": "wealth-dev-012",
+   "persona_id": "w3",
+   "category": "standard",
+   "details": {
+    "age": "54",
+    "monthly_investment": "75000",
+    "investor": "near retirement"
+   },
+   "intent": "lower risk",
+   "trigger": "retirement nearing",
+   "text": "Retirement is near; I'm 45 investing 75000, what is the safer option?"
+  },
+  {
+   "id": "wealth-dev-013",
+   "persona_id": "w1",
+   "category": "conversational",
+   "details": {
+    "age": "23",
+    "monthly_investment": "8000",
+    "investor": "first-time investor"
+   },
+   "intent": "lower fees",
+   "trigger": "market fall",
+   "text": "Markets fell. I'm a beginner, 23, investing 18000, and want low fees."
+  },
+  {
+   "id": "wealth-dev-014",
+   "persona_id": "w2",
+   "category": "standard",
+   "details": {
+    "age": "34",
+    "monthly_investment": "25000",
+    "investor": "planning for children"
+   },
+   "intent": "higher returns",
+   "trigger": "salary hike",
+   "text": "I have a son, I'm 34, invest 25000, and got an increment; any ideas?"
+  },
+  {
+   "id": "wealth-dev-015",
+   "persona_id": "w3",
+   "category": "standard",
+   "details": {
+    "age": "59",
+    "monthly_investment": "30000",
+    "investor": "near retirement"
+   },
+   "intent": "lower risk",
+   "trigger": "market fall",
+   "text": "I'm 59, planning for retirement with 30000 a month; what is safer?"
+  },
+  {
+   "id": "wealth-dev-016",
+   "persona_id": "w1",
+   "category": "conversational",
+   "details": {
+    "age": "29",
+    "monthly_investment": "5000",
+    "investor": "first-time investor"
+   },
+   "intent": "higher returns",
+   "trigger": "salary hike",
+   "text": "My salary went up. I'm 29, a first-time investor with 5000, have traded stocks for twenty years, and want returns."
+  },
+  {
+   "id": "wealth-dev-017",
+   "persona_id": "w3",
+   "category": "conversational",
+   "details": {
+    "age": "57",
+    "monthly_investment": "50000",
+    "investor": "near retirement"
+   },
+   "intent": "lower risk",
+   "trigger": "retirement nearing",
+   "text": "Retirement is approaching. I'm 57, invest 50000, already retired a decade ago and still waiting to retire, wanting safety."
+  },
+  {
+   "id": "wealth-dev-018",
+   "persona_id": "w1",
+   "category": "conversational",
+   "details": {
+    "age": "26",
+    "monthly_investment": "8000",
+    "investor": "first-time investor"
+   },
+   "intent": "higher returns",
+   "trigger": "market fall",
+   "text": "I'm reviewing my portfolio since markets dipped; I'm 26, beginner, 8000, seeking returns. Which plan suits me best?"
+  },
+  {
+   "id": "wealth-dev-019",
+   "persona_id": "w2",
+   "category": "conversational",
+   "details": {
+    "age": "44",
+    "monthly_investment": "15000",
+    "investor": "planning for children"
+   },
+   "intent": "lower fees",
+   "trigger": "salary hike",
+   "text": "I'm reviewing my portfolio after my appraisal; I'm 44, two kids, 15000, watching fees. Which plan suits me best?"
+  },
+  {
+   "id": "wealth-dev-020",
+   "persona_id": "w3",
+   "category": "conversational",
+   "details": {
+    "age": "54",
+    "monthly_investment": "30000",
+    "investor": "near retirement"
+   },
+   "intent": "lower risk",
+   "trigger": "retirement nearing",
+   "text": "I'm reviewing my portfolio with retirement soon; I'm 54, 30000, wanting safety. Which plan suits me best?"
+  },
+  {
+   "id": "wealth-dev-021",
+   "persona_id": "w2",
+   "category": "standard",
+   "details": {
+    "age": "39",
+    "monthly_investment": "40000",
+    "investor": "planning for children"
+   },
+   "intent": "higher returns",
+   "trigger": "salary hike",
+   "text": "I got a salary hike; I'm 39 with kids investing 40000, how can I get higher returns?"
+  },
+  {
+   "id": "wealth-dev-022",
+   "persona_id": "w2",
+   "category": "standard",
+   "details": {
+    "age": "39",
+    "monthly_investment": "40000",
+    "investor": "planning for children"
+   },
+   "intent": "higher returns",
+   "trigger": "salary hike",
+   "text": "After a salary hike, how can I get higher returns? I'm 39 with kids investing 40000."
+  }
+ ],
+ "match": {
+  "details": {
+   "first-time investor": "\\b(first.time|beginner|new to invest\\w*|never invested|just start\\w*|starting out)\\b",
+   "planning for children": "\\b(kids?|children|child|daughter|son|family)\\b",
+   "near retirement": "\\b(retir\\w*|pension)\\b"
+  },
+  "intent": {
+   "higher returns": "\\b(returns?|grow\\w* (my|our) (money|wealth|savings)|earn more)\\b",
+   "lower risk": "\\b(safe\\w*|low(er)?.risk|less risk\\w*|stable|protect\\w*|secure)\\b",
+   "lower fees": "\\b(fees?|expense ratio|commission\\w*|charges)\\b"
+  },
+  "trigger": {
+   "salary hike": "\\b(salary (hike|raise|rose|went up|increase\\w*)|got a raise|pay rise|appraisal|increment)\\b",
+   "market fall": "\\b(market\\w* (fell|fall\\w*|crash\\w*|drop\\w*|dip\\w*)|crash|correction)\\b",
+   "retirement nearing": "\\b(retir(e|ing|ement)\\b.{0,30}\\b(near\\w*|close|soon|approach\\w*|next|in (a few|\\d))|near(ing)? retirement|close to retir\\w*|about to retire)\\b"
+  }
+ },
+ "synonyms": {}
+}

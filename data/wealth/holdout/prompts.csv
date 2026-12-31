@@ -1,0 +1,9 @@
+﻿id,domain,persona,type,age,monthly_investment,investor,intent,trigger,planted_fault,prompt
+wealth-hol-001,Wealth management,first-time investor,keyword,29,2000,first-time investor,lower risk,market fall,,never invested market crash safe option 29 2000
+wealth-hol-002,Wealth management,mid-career family planner,standard,34,40000,planning for children,lower fees,salary hike,,"My pay rise helps; I'm 34 with a daughter, investing 40000, who charges lower fees?"
+wealth-hol-003,Wealth management,pre-retiree,conversational,57,75000,near retirement,higher returns,retirement nearing,,"I'm about to retire. I'm 57, invest 75000, and want my money to earn more."
+wealth-hol-004,Wealth management,first-time investor,keyword,23,5000,first-time investor,higher returns,salary hike,,first-time investor appraisal returns 23 5000
+wealth-hol-005,Wealth management,mid-career family planner,standard,44,25000,planning for children,lower risk,market fall,missing_detail,The market fell; what is a safer choice for my children?
+wealth-hol-006,Wealth management,pre-retiree,standard,59,50000,near retirement,lower fees,retirement nearing,wrong_detail,"Retirement is close; I'm 29 investing 50000, who has lower fees?"
+wealth-hol-007,Wealth management,first-time investor,standard,26,8000,first-time investor,lower fees,salary hike,missing_intent,"I'm a beginner, 26, putting in 8000 after my raise; thoughts?"
+wealth-hol-008,Wealth management,mid-career family planner,conversational,39,15000,planning for children,lower risk,market fall,contradiction,"Markets crashed. I'm 39 with a son, invest 15000, have no children, and want something safe."

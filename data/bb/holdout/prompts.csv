@@ -1,0 +1,12 @@
+﻿id,domain,persona,type,age,monthly_bill,profile,intent,trigger,planted_fault,prompt
+bb-hol-001,Home broadband,person living by themselves,keyword,45,900,lives alone,lower monthly cost,contract ending,,contract ending lower cost broadband solo 45 900
+bb-hol-002,Home broadband,parent in a couple with children,keyword,25,700,couple with children,lower monthly cost,price rise,,price rise cheaper family internet baby 25 700
+bb-hol-003,Home broadband,tenant sharing a flat,keyword,35,500,shares a flat,faster speed,moving home,,moving home quicker wifi flatmates 35 500
+bb-hol-004,Home broadband,person living by themselves,standard,45,500,lives alone,lower monthly cost,contract ending,missing_detail,"My contract is ending; I'm 45 and pay 500, so which plan costs less?"
+bb-hol-005,Home broadband,parent in a couple with children,keyword,45,900,couple with children,faster speed,price rise,missing_detail,price rise faster wifi 900
+bb-hol-006,Home broadband,person living by themselves,conversational,35,900,lives alone,lower monthly cost,moving home,wrong_detail,"I'm moving. I'm 53, live alone, pay 900 and want to spend less."
+bb-hol-007,Home broadband,tenant sharing a flat,standard,25,500,shares a flat,faster speed,connection keeps dropping,missing_intent,"Our shared flat's line keeps dropping; I'm 25 and we pay 500, any views?"
+bb-hol-008,Home broadband,parent in a couple with children,standard,25,900,couple with children,lower monthly cost,contract ending,missing_trigger,"I'm 25, my partner and I have a child and pay 900; what's cheaper?"
+bb-hol-009,Home broadband,tenant sharing a flat,conversational,35,700,shares a flat,lower monthly cost,moving home,contradiction,"We're moving flats. I'm 35, share with flatmates, nobody else lives there, and 700 is high."
+bb-hol-010,Home broadband,person living by themselves,standard,25,700,lives alone,lower monthly cost,price rise,similarity,"Since the price rise, I'm 25, alone on 700; who charges less?"
+bb-hol-011,Home broadband,person living by themselves,standard,25,700,lives alone,lower monthly cost,price rise,similarity,"I'm 25 and solo, my 700 bill went up; is anyone cheaper?"

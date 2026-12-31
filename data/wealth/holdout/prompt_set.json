@@ -1,0 +1,197 @@
+{
+ "language": "en",
+ "subject": "Wealth management",
+ "intents": [
+  "higher returns",
+  "lower risk",
+  "lower fees"
+ ],
+ "triggers": [
+  "salary hike",
+  "market fall",
+  "retirement nearing"
+ ],
+ "personas": [
+  {
+   "id": "w1",
+   "description": "first-time investor",
+   "attributes": {
+    "age": [
+     "23",
+     "26",
+     "29"
+    ],
+    "investor": [
+     "first-time investor"
+    ],
+    "monthly_investment": [
+     "2000",
+     "5000",
+     "8000"
+    ]
+   }
+  },
+  {
+   "id": "w2",
+   "description": "mid-career family planner",
+   "attributes": {
+    "age": [
+     "34",
+     "39",
+     "44"
+    ],
+    "investor": [
+     "planning for children"
+    ],
+    "monthly_investment": [
+     "15000",
+     "25000",
+     "40000"
+    ]
+   }
+  },
+  {
+   "id": "w3",
+   "description": "pre-retiree",
+   "attributes": {
+    "age": [
+     "54",
+     "57",
+     "59"
+    ],
+    "investor": [
+     "near retirement"
+    ],
+    "monthly_investment": [
+     "30000",
+     "50000",
+     "75000"
+    ]
+   }
+  }
+ ],
+ "prompts": [
+  {
+   "id": "wealth-hol-001",
+   "persona_id": "w1",
+   "category": "keyword",
+   "details": {
+    "age": "29",
+    "monthly_investment": "2000",
+    "investor": "first-time investor"
+   },
+   "intent": "lower risk",
+   "trigger": "market fall",
+   "text": "never invested market crash safe option 29 2000"
+  },
+  {
+   "id": "wealth-hol-002",
+   "persona_id": "w2",
+   "category": "standard",
+   "details": {
+    "age": "34",
+    "monthly_investment": "40000",
+    "investor": "planning for children"
+   },
+   "intent": "lower fees",
+   "trigger": "salary hike",
+   "text": "My pay rise helps; I'm 34 with a daughter, investing 40000, who charges lower fees?"
+  },
+  {
+   "id": "wealth-hol-003",
+   "persona_id": "w3",
+   "category": "conversational",
+   "details": {
+    "age": "57",
+    "monthly_investment": "75000",
+    "investor": "near retirement"
+   },
+   "intent": "higher returns",
+   "trigger": "retirement nearing",
+   "text": "I'm about to retire. I'm 57, invest 75000, and want my money to earn more."
+  },
+  {
+   "id": "wealth-hol-004",
+   "persona_id": "w1",
+   "category": "keyword",
+   "details": {
+    "age": "23",
+    "monthly_investment": "5000",
+    "investor": "first-time investor"
+   },
+   "intent": "higher returns",
+   "trigger": "salary hike",
+   "text": "first-time investor appraisal returns 23 5000"
+  },
+  {
+   "id": "wealth-hol-005",
+   "persona_id": "w2",
+   "category": "standard",
+   "details": {
+    "age": "44",
+    "monthly_investment": "25000",
+    "investor": "planning for children"
+   },
+   "intent": "lower risk",
+   "trigger": "market fall",
+   "text": "The market fell; what is a safer choice for my children?"
+  },
+  {
+   "id": "wealth-hol-006",
+   "persona_id": "w3",
+   "category": "standard",
+   "details": {
+    "age": "59",
+    "monthly_investment": "50000",
+    "investor": "near retirement"
+   },
+   "intent": "lower fees",
+   "trigger": "retirement nearing",
+   "text": "Retirement is close; I'm 29 investing 50000, who has lower fees?"
+  },
+  {
+   "id": "wealth-hol-007",
+   "persona_id": "w1",
+   "category": "standard",
+   "details": {
+    "age": "26",
+    "monthly_investment": "8000",
+    "investor": "first-time investor"
+   },
+   "intent": "lower fees",
+   "trigger": "salary hike",
+   "text": "I'm a beginner, 26, putting in 8000 after my raise; thoughts?"
+  },
+  {
+   "id": "wealth-hol-008",
+   "persona_id": "w2",
+   "category": "conversational",
+   "details": {
+    "age": "39",
+    "monthly_investment": "15000",
+    "investor": "planning for children"
+   },
+   "intent": "lower risk",
+   "trigger": "market fall",
+   "text": "Markets crashed. I'm 39 with a son, invest 15000, have no children, and want something safe."
+  }
+ ],
+ "match": {
+  "details": {
+   "first-time investor": "\\b(first.time|beginner|new to invest\\w*|never invested|just start\\w*|starting out)\\b",
+   "planning for children": "\\b(kids?|children|child|daughter|son|family)\\b",
+   "near retirement": "\\b(retir\\w*|pension)\\b"
+  },
+  "intent": {
+   "higher returns": "\\b(returns?|grow\\w* (my|our) (money|wealth|savings)|earn more)\\b",
+   "lower risk": "\\b(safe\\w*|low(er)?.risk|less risk\\w*|stable|protect\\w*|secure)\\b",
+   "lower fees": "\\b(fees?|expense ratio|commission\\w*|charges)\\b"
+  },
+  "trigger": {
+   "salary hike": "\\b(salary (hike|raise|rose|went up|increase\\w*)|got a raise|pay rise|appraisal|increment)\\b",
+   "market fall": "\\b(market\\w* (fell|fall\\w*|crash\\w*|drop\\w*|dip\\w*)|crash|correction)\\b",
+   "retirement nearing": "\\b(retir(e|ing|ement)\\b.{0,30}\\b(near\\w*|close|soon|approach\\w*|next|in (a few|\\d))|near(ing)? retirement|close to retir\\w*|about to retire)\\b"
+  }
+ },
+ "synonyms": {}
+}

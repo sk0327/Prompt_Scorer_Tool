@@ -1,0 +1,9 @@
+﻿id,domain,persona,type,age,monthly_income,customer,intent,trigger,planted_fault,prompt
+bank-hol-001,Retail banking,salaried professional,keyword,34,120000,salaried employee,higher savings return,job change,,new job higher savings returns salaried 34 120000
+bank-hol-002,Retail banking,small business owner,standard,52,250000,business owner,fewer bank charges,new charges,,"My business account shows new charges; I'm 52, earning 250000, how do I avoid these fees?"
+bank-hol-003,Retail banking,retired account holder,conversational,68,45000,retired,lower loan rate,buying a home,,"We are buying a flat for retirement. I'm retired, 68, on 45000, and need a lower loan rate."
+bank-hol-004,Retail banking,small business owner,keyword,44,150000,business owner,lower loan rate,rate change,,rate change cheaper loan business owner 44 150000
+bank-hol-005,Retail banking,salaried professional,standard,28,60000,salaried employee,higher savings return,rate change,missing_detail,Rates went up; where can savings earn better returns for a salaried person?
+bank-hol-006,Retail banking,retired account holder,standard,62,30000,retired,fewer bank charges,new charges,wrong_detail,"I'm retired, 26, on 30000 and see new fees; which bank has no charges?"
+bank-hol-007,Retail banking,small business owner,standard,37,90000,business owner,lower loan rate,job change,missing_trigger,"I'm 37, run a business and earn 90000; where is a cheaper loan?"
+bank-hol-008,Retail banking,salaried professional,conversational,39,80000,salaried employee,fewer bank charges,new charges,contradiction,"My bank started charging me. I'm 39, salaried, earn 80000, have been unemployed for years, and want no fees."

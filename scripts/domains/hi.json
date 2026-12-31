@@ -1,0 +1,82 @@
+{
+ "code": "hi",
+ "subject": "Health insurance",
+ "money": "annual_budget",
+ "profile": "household",
+ "intents": [
+  "lower premium",
+  "wider coverage",
+  "cashless hospitals"
+ ],
+ "triggers": [
+  "policy renewal due",
+  "new baby",
+  "job change",
+  "premium hike"
+ ],
+ "personas": [
+  {
+   "id": "h1",
+   "description": "single young adult",
+   "profile_value": "single adult",
+   "ages": [
+    24,
+    29,
+    35
+   ],
+   "money": [
+    8000,
+    12000,
+    18000
+   ]
+  },
+  {
+   "id": "h2",
+   "description": "family with children",
+   "profile_value": "family with children",
+   "ages": [
+    36,
+    41,
+    46
+   ],
+   "money": [
+    20000,
+    30000,
+    40000
+   ]
+  },
+  {
+   "id": "h3",
+   "description": "senior couple",
+   "profile_value": "senior couple",
+   "ages": [
+    61,
+    66,
+    71
+   ],
+   "money": [
+    25000,
+    35000,
+    45000
+   ]
+  }
+ ],
+ "match": {
+  "details": {
+   "single adult": "\\b(single|alone|just me|myself|on my own|unmarried)\\b",
+   "family with children": "\\b(kids?|child|children|baby|family)\\b",
+   "senior couple": "\\b(senior|retired|my (wife|husband)|elderly|couple)\\b"
+  },
+  "intent": {
+   "lower premium": "\\b(cheap\\w*|lower|less|afford\\w*|save|reduce)\\b",
+   "wider coverage": "\\b(coverage|wider|comprehensive|benefits)\\b",
+   "cashless hospitals": "\\b(cashless|network hospitals?|direct billing)\\b"
+  },
+  "trigger": {
+   "policy renewal due": "\\b(renewal|renew\\w*)\\b",
+   "new baby": "\\b(baby|newborn)\\b",
+   "job change": "\\b(new job|job change|changed jobs|left my job)\\b",
+   "premium hike": "\\b(premium (went up|rose|hike|increase\\w*)|hike|went up|rose|raised)\\b"
+  }
+ }
+}

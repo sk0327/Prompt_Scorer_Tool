@@ -1,0 +1,50 @@
+{
+ "repetition": {
+  "opening_words": 3,
+  "closing_words": 4,
+  "min_count": 3,
+  "phrase_words": 5,
+  "phrase_min_count": 4,
+  "first_word_share": 0.2,
+  "first_word_min_prompts": 5
+ },
+ "spread": {
+  "max_share": 0.6,
+  "min_prompts": 8
+ },
+ "similarity": {
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "threshold": {
+   "lexical": 0.5,
+   "model": 0.65
+  },
+  "show_top": 8,
+  "same_group": true,
+  "method": "lexical",
+  "overlap": 0.7
+ },
+ "gateway": {
+  "mode": "off",
+  "base_url": "",
+  "model": "",
+  "api_key_env": "PQS_GATEWAY_KEY",
+  "timeout": 60,
+  "batch_size": 20,
+  "human_min": 3,
+  "replies_dir": "model_replies"
+ },
+ "length": {
+  "keyword": [
+   4,
+   10
+  ],
+  "standard": [
+   10,
+   28
+  ],
+  "conversational": [
+   8,
+   35
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+[
+ {
+  "prompt_id": "bb-hol-004",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "bb-hol-005",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "bb-hol-006",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "bb-hol-007",
+  "check": "missing_intent"
+ },
+ {
+  "prompt_id": "bb-hol-008",
+  "check": "missing_trigger"
+ },
+ {
+  "prompt_id": "bb-hol-009",
+  "check": "contradiction"
+ },
+ {
+  "prompt_id": "bb-hol-010",
+  "check": "similarity",
+  "partner": "bb-hol-011"
+ },
+ {
+  "prompt_id": "bb-hol-011",
+  "check": "similarity",
+  "partner": "bb-hol-010"
+ }
+]

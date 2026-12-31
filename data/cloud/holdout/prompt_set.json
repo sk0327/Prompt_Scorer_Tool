@@ -1,0 +1,197 @@
+{
+ "language": "en",
+ "subject": "Enterprise cloud",
+ "intents": [
+  "lower software cost",
+  "stronger security",
+  "easier integration"
+ ],
+ "triggers": [
+  "contract renewal",
+  "security incident",
+  "rapid growth"
+ ],
+ "personas": [
+  {
+   "id": "e1",
+   "description": "IT head at a retail chain",
+   "attributes": {
+    "employees": [
+     "250",
+     "400",
+     "600"
+    ],
+    "company": [
+     "retail chain"
+    ],
+    "monthly_spend": [
+     "5000",
+     "8000",
+     "12000"
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "description": "operations lead at a logistics firm",
+   "attributes": {
+    "employees": [
+     "120",
+     "180",
+     "320"
+    ],
+    "company": [
+     "logistics firm"
+    ],
+    "monthly_spend": [
+     "3000",
+     "4500",
+     "7000"
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "description": "founder of a fintech startup",
+   "attributes": {
+    "employees": [
+     "20",
+     "45",
+     "80"
+    ],
+    "company": [
+     "fintech startup"
+    ],
+    "monthly_spend": [
+     "1500",
+     "2000",
+     "2500"
+    ]
+   }
+  }
+ ],
+ "prompts": [
+  {
+   "id": "cloud-hol-001",
+   "persona_id": "e1",
+   "category": "keyword",
+   "details": {
+    "employees": "600",
+    "monthly_spend": "5000",
+    "company": "retail chain"
+   },
+   "intent": "stronger security",
+   "trigger": "security incident",
+   "text": "retail breach stronger security cloud 600 staff 5000"
+  },
+  {
+   "id": "cloud-hol-002",
+   "persona_id": "e2",
+   "category": "standard",
+   "details": {
+    "employees": "320",
+    "monthly_spend": "3000",
+    "company": "logistics firm"
+   },
+   "intent": "lower software cost",
+   "trigger": "contract renewal",
+   "text": "Our freight contract ends soon; 320 staff on 3000, who can cost us less?"
+  },
+  {
+   "id": "cloud-hol-003",
+   "persona_id": "e3",
+   "category": "conversational",
+   "details": {
+    "employees": "45",
+    "monthly_spend": "2500",
+    "company": "fintech startup"
+   },
+   "intent": "easier integration",
+   "trigger": "rapid growth",
+   "text": "Our startup is scaling fast. We're 45 people, spend 2500, and need clean API integration."
+  },
+  {
+   "id": "cloud-hol-004",
+   "persona_id": "e1",
+   "category": "keyword",
+   "details": {
+    "employees": "400",
+    "monthly_spend": "12000",
+    "company": "retail chain"
+   },
+   "intent": "lower software cost",
+   "trigger": "rapid growth",
+   "text": "retail growth lower cloud cost 400 staff 12000"
+  },
+  {
+   "id": "cloud-hol-005",
+   "persona_id": "e2",
+   "category": "standard",
+   "details": {
+    "employees": "120",
+    "monthly_spend": "4500",
+    "company": "logistics firm"
+   },
+   "intent": "stronger security",
+   "trigger": "security incident",
+   "text": "After a ransomware scare at our warehouse, what protects us?"
+  },
+  {
+   "id": "cloud-hol-006",
+   "persona_id": "e3",
+   "category": "standard",
+   "details": {
+    "employees": "80",
+    "monthly_spend": "2000",
+    "company": "fintech startup"
+   },
+   "intent": "lower software cost",
+   "trigger": "contract renewal",
+   "text": "Renewal time; our fintech has 30 people on 2000, which is cheaper?"
+  },
+  {
+   "id": "cloud-hol-007",
+   "persona_id": "e1",
+   "category": "standard",
+   "details": {
+    "employees": "250",
+    "monthly_spend": "8000",
+    "company": "retail chain"
+   },
+   "intent": "easier integration",
+   "trigger": "rapid growth",
+   "text": "Our retail chain has 250 staff on 8000; what integrates well?"
+  },
+  {
+   "id": "cloud-hol-008",
+   "persona_id": "e2",
+   "category": "conversational",
+   "details": {
+    "employees": "180",
+    "monthly_spend": "3000",
+    "company": "logistics firm"
+   },
+   "intent": "lower software cost",
+   "trigger": "contract renewal",
+   "text": "Contract renewal is here. We're logistics, 180 staff, pay 3000, never signed any contract, and want savings."
+  }
+ ],
+ "match": {
+  "details": {
+   "retail chain": "\\b(retail\\w*|stores?|shops?)\\b",
+   "logistics firm": "\\b(logistics|freight|fleet|warehous\\w*|shipping|courier)\\b",
+   "fintech startup": "\\b(fintech|startup|payments?)\\b"
+  },
+  "intent": {
+   "lower software cost": "\\b(cheap\\w*|cost\\w*|lower\\w*|save|reduce\\w*|cut|spend less|affordab\\w*)\\b",
+   "stronger security": "\\b(secur\\w*|protect\\w*|safer|compliance|encrypt\\w*)\\b",
+   "easier integration": "\\b(integrat\\w*|connect\\w*|plug(s|ged)? in|apis?|works with)\\b"
+  },
+  "trigger": {
+   "contract renewal": "\\b(renew\\w*|contract (ends?|ending|expir\\w*|is up))\\b",
+   "security incident": "\\b(breach\\w*|incident|hack\\w*|attack\\w*|phishing|ransomware)\\b",
+   "rapid growth": "\\b(grow(ing|th|n)|scal(e|ing)|doubl\\w*|expan\\w*|hiring)\\b"
+  }
+ },
+ "synonyms": {}
+}

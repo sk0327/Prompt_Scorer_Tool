@@ -1,0 +1,80 @@
+{
+ "code": "fmcg",
+ "subject": "FMCG groceries",
+ "money": "grocery_budget",
+ "profile": "shopper",
+ "intents": [
+  "better value",
+  "healthier ingredients",
+  "reliable availability"
+ ],
+ "triggers": [
+  "price rise",
+  "out of stock",
+  "health advice"
+ ],
+ "personas": [
+  {
+   "id": "f1",
+   "description": "parent of a toddler",
+   "profile_value": "parent of a toddler",
+   "ages": [
+    27,
+    32,
+    36
+   ],
+   "money": [
+    6000,
+    8000,
+    11000
+   ]
+  },
+  {
+   "id": "f2",
+   "description": "fitness-focused adult",
+   "profile_value": "gym goer",
+   "ages": [
+    22,
+    29,
+    38
+   ],
+   "money": [
+    4000,
+    7000,
+    9000
+   ]
+  },
+  {
+   "id": "f3",
+   "description": "shopper for a joint family",
+   "profile_value": "joint family shopper",
+   "ages": [
+    41,
+    48,
+    55
+   ],
+   "money": [
+    15000,
+    18000,
+    25000
+   ]
+  }
+ ],
+ "match": {
+  "details": {
+   "parent of a toddler": "\\b(toddler|little one|2.year.old|parent of|my (son|daughter|kid|child))\\b",
+   "gym goer": "\\b(gym|fitness|work(ing)? out|workouts?|training|protein)\\b",
+   "joint family shopper": "\\b(joint family|large family|big family|family of (six|seven|eight)|household of)\\b"
+  },
+  "intent": {
+   "better value": "\\b(value|cheap\\w*|save|saving|deals?|less|offers?|afford\\w*)\\b",
+   "healthier ingredients": "\\b(health\\w*|natural|no added sugar|low sugar|preservative.free|organic|clean ingredients|nutritious)\\b",
+   "reliable availability": "\\b(in stock|available|availability|reliabl\\w*|regular supply|deliver\\w*|always (get|find))\\b"
+  },
+  "trigger": {
+   "price rise": "\\b(price (rise|rose|hike|went up|increase\\w*)|went up|got (costlier|expensive)|costlier)\\b",
+   "out of stock": "\\b(out of stock|sold out|unavailable|empty shelves|keeps running out)\\b",
+   "health advice": "\\b(doctor|dietitian|nutritionist|paediatrician|health advice|advised)\\b"
+  }
+ }
+}

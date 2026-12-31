@@ -1,0 +1,22 @@
+dev|h1|k|24|8000|0|2||single 24 budget 8000 cheaper health plan, new job
+dev|h1|s|29|12000|2|0||I'm single, 29, with a 12000 budget; my renewal is coming, so which insurer has the most cashless hospitals?
+dev|h1|c|35|18000|1|3||My premium went up again. I'm single, 35, can spend 18000, and I want wider coverage for it.
+dev|h2|k|36|20000|1|1||family with kids 36 budget 20000 better coverage, newborn
+dev|h2|s|41|30000|0|0||With two kids and a 30000 budget at 41, how can I get a lower premium at renewal?
+dev|h2|c|46|40000|2|2||I started a new job and my family needs cover. I'm 46, can spend 40000, and want cashless hospitals near us.
+dev|h3|k|61|25000|1|0||senior couple 61 budget 25000 wider coverage renewal
+dev|h3|s|66|35000|0|3||My wife and I are retired, I'm 66 with a 35000 budget; after the premium hike, how can we pay less?
+dev|h3|c|71|45000|2|1||Our son just had a newborn and we want to be near him. I'm 71, my wife and I can spend 45000, and cashless hospitals matter.
+dev|h2|s|36|30000|1|0|missing_detail|My renewal is due and I want wider coverage for my family; which plan is best?
+dev|h1|c|29|12000|0|3|wrong_detail|My premium hike hurt, I'm single and 49 with a 12000 budget, so I need something lower.
+dev|h3|s|61|35000|1|1|missing_intent|My wife and I are retired, I'm 61 with a 35000 budget, and a newborn just joined the family; any advice?
+dev|h2|s|41|20000|0|2|missing_trigger|I'm 41 with kids and a 20000 budget; which family plan is cheapest?
+dev|h1|c|35|18000|2|0|contradiction|My renewal is coming. I'm single, 35, can spend 18000, and I need cashless hospitals for my wife and three kids.
+dev|h2|s|46|40000|1|3|similarity|After the premium hike, I'm 46 with kids and 40000 to spend; which plan has wider coverage?
+dev|h2|s|46|40000|1|3|similarity|Since the premium hike, I'm 46 with children and 40000 to spend; which insurer offers broader coverage?
+holdout|h1|s|35|8000|2|1||I'm single, 35, just had a baby and can spend 8000; which plan has cashless hospitals?
+holdout|h2|c|41|40000|0|0||My renewal is next month and money's tight. I'm 41, with kids and 40000 to spend, so I need a cheaper plan.
+holdout|h3|k|71|35000|2|3||senior couple 71 budget 35000 cashless hospitals premium hike
+holdout|h1|k|24|18000|1|0||single 24 budget 18000 wider coverage renewal
+holdout|h2|s|46|30000|0|3|wrong_detail|After the premium hike, I'm 64 with kids and 30000 to spend; which plan is cheaper?
+holdout|h3|c|66|25000|1|2|missing_trigger|My wife and I are retired. I'm 66, we can spend 25000, and we want wider coverage than we have now.

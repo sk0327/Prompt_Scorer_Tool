@@ -1,0 +1,80 @@
+{
+ "code": "wealth",
+ "subject": "Wealth management",
+ "money": "monthly_investment",
+ "profile": "investor",
+ "intents": [
+  "higher returns",
+  "lower risk",
+  "lower fees"
+ ],
+ "triggers": [
+  "salary hike",
+  "market fall",
+  "retirement nearing"
+ ],
+ "personas": [
+  {
+   "id": "w1",
+   "description": "first-time investor",
+   "profile_value": "first-time investor",
+   "ages": [
+    23,
+    26,
+    29
+   ],
+   "money": [
+    2000,
+    5000,
+    8000
+   ]
+  },
+  {
+   "id": "w2",
+   "description": "mid-career family planner",
+   "profile_value": "planning for children",
+   "ages": [
+    34,
+    39,
+    44
+   ],
+   "money": [
+    15000,
+    25000,
+    40000
+   ]
+  },
+  {
+   "id": "w3",
+   "description": "pre-retiree",
+   "profile_value": "near retirement",
+   "ages": [
+    54,
+    57,
+    59
+   ],
+   "money": [
+    30000,
+    50000,
+    75000
+   ]
+  }
+ ],
+ "match": {
+  "details": {
+   "first-time investor": "\\b(first.time|beginner|new to invest\\w*|never invested|just start\\w*|starting out)\\b",
+   "planning for children": "\\b(kids?|children|child|daughter|son|family)\\b",
+   "near retirement": "\\b(retir\\w*|pension)\\b"
+  },
+  "intent": {
+   "higher returns": "\\b(returns?|grow\\w* (my|our) (money|wealth|savings)|earn more)\\b",
+   "lower risk": "\\b(safe\\w*|low(er)?.risk|less risk\\w*|stable|protect\\w*|secure)\\b",
+   "lower fees": "\\b(fees?|expense ratio|commission\\w*|charges)\\b"
+  },
+  "trigger": {
+   "salary hike": "\\b(salary (hike|raise|rose|went up|increase\\w*)|got a raise|pay rise|appraisal|increment)\\b",
+   "market fall": "\\b(market\\w* (fell|fall\\w*|crash\\w*|drop\\w*|dip\\w*)|crash|correction)\\b",
+   "retirement nearing": "\\b(retir(e|ing|ement)\\b.{0,30}\\b(near\\w*|close|soon|approach\\w*|next|in (a few|\\d))|near(ing)? retirement|close to retir\\w*|about to retire)\\b"
+  }
+ }
+}

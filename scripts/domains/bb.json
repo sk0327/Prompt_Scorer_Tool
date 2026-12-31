@@ -1,0 +1,88 @@
+{
+ "code": "bb",
+ "subject": "Home broadband",
+ "money": "monthly_bill",
+ "profile": "profile",
+ "intents": [
+  "lower monthly cost",
+  "faster speed",
+  "fewer dropouts"
+ ],
+ "triggers": [
+  "contract ending",
+  "price rise",
+  "moving home",
+  "connection keeps dropping"
+ ],
+ "personas": [
+  {
+   "id": "p1",
+   "description": "person living by themselves",
+   "profile_value": "lives alone",
+   "ages": [
+    25,
+    35,
+    45
+   ],
+   "money": [
+    500,
+    700,
+    900,
+    1200,
+    1500
+   ]
+  },
+  {
+   "id": "p2",
+   "description": "parent in a couple with children",
+   "profile_value": "couple with children",
+   "ages": [
+    25,
+    35,
+    45
+   ],
+   "money": [
+    500,
+    700,
+    900,
+    1200,
+    1500
+   ]
+  },
+  {
+   "id": "p3",
+   "description": "tenant sharing a flat",
+   "profile_value": "shares a flat",
+   "ages": [
+    25,
+    35,
+    45
+   ],
+   "money": [
+    500,
+    700,
+    900,
+    1200,
+    1500
+   ]
+  }
+ ],
+ "match": {
+  "details": {
+   "lives alone": "\\b(alone|solo|single|by (myself|themselves)|on my own|just me|only me)\\b",
+   "couple with children": "\\b(couple|partner|wife|husband|parents?|family)\\b.*\\b(kids?|child|children|baby|toddler)\\b|\\b(kids?|child|children|baby|toddler)\\b.*\\b(couple|partner|wife|husband|parents?|family)\\b|\\bfamily\\b",
+   "shares a flat": "\\b(flat ?share\\w*|shar(e|ed|ing)\\b.{0,12}\\b(flat|house)|flatmates?|shared (flat|house)|our flat)"
+  },
+  "intent": {
+   "lower monthly cost": "\\b(cheap\\w*|less|lower\\w*|cut|reduce|save|cost\\w*|under|too much|steep|far too|too high|high|tight|thin)\\b",
+   "faster speed": "\\b(fast\\w*|speed|quick\\w*|uploads?|downloads?)\\b",
+   "fewer dropouts": "\\b(stable|stability|steady|reliabl\\w*|connected|dropouts?|drops? (out )?(less|least)|fail\\w*|freez\\w*|disconnect\\w*|stall\\w*|stop\\w*|dropping|cutting out)\\b"
+  },
+  "trigger": {
+   "contract ending": "\\b(contract|deal|lease|plan)\\b.*\\b(end\\w*|expir\\w*|over|renew\\w*)\\b",
+   "price rise": "\\b(price (rise|went)|went up|rose|raised|climbed|jumped|now costs|now \\d+)\\b",
+   "moving home": "\\b(mov(e|ing)|shifting|relocat\\w*)\\b",
+   "connection keeps dropping": "\\b(dropp?(s|ing)|drop (out|less|least)|dropouts?|cut(s|ting) out|disconnect\\w*|fail\\w*|freez\\w*|stall\\w*|stopping|kicked)\\b"
+  }
+ }
+}

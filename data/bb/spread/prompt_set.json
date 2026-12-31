@@ -1,0 +1,257 @@
+{
+ "language": "en",
+ "subject": "Home broadband",
+ "intents": [
+  "lower monthly cost",
+  "faster speed",
+  "fewer dropouts"
+ ],
+ "triggers": [
+  "contract ending",
+  "price rise",
+  "moving home",
+  "connection keeps dropping"
+ ],
+ "personas": [
+  {
+   "id": "p1",
+   "description": "person living by themselves",
+   "attributes": {
+    "age": [
+     "25",
+     "35",
+     "45"
+    ],
+    "profile": [
+     "lives alone"
+    ],
+    "monthly_bill": [
+     "500",
+     "700",
+     "900",
+     "1200",
+     "1500"
+    ]
+   }
+  },
+  {
+   "id": "p2",
+   "description": "parent in a couple with children",
+   "attributes": {
+    "age": [
+     "25",
+     "35",
+     "45"
+    ],
+    "profile": [
+     "couple with children"
+    ],
+    "monthly_bill": [
+     "500",
+     "700",
+     "900",
+     "1200",
+     "1500"
+    ]
+   }
+  },
+  {
+   "id": "p3",
+   "description": "tenant sharing a flat",
+   "attributes": {
+    "age": [
+     "25",
+     "35",
+     "45"
+    ],
+    "profile": [
+     "shares a flat"
+    ],
+    "monthly_bill": [
+     "500",
+     "700",
+     "900",
+     "1200",
+     "1500"
+    ]
+   }
+  }
+ ],
+ "prompts": [
+  {
+   "id": "bb-spr-001",
+   "persona_id": "p1",
+   "category": "keyword",
+   "details": {
+    "age": "25",
+    "monthly_bill": "500",
+    "profile": "lives alone"
+   },
+   "intent": "lower monthly cost",
+   "trigger": "contract ending",
+   "text": "contract ending cheaper broadband alone 25 500"
+  },
+  {
+   "id": "bb-spr-002",
+   "persona_id": "p1",
+   "category": "standard",
+   "details": {
+    "age": "25",
+    "monthly_bill": "700",
+    "profile": "lives alone"
+   },
+   "intent": "faster speed",
+   "trigger": "moving home",
+   "text": "I'm 25, live alone and pay 700; I'm moving home, so which plan is faster?"
+  },
+  {
+   "id": "bb-spr-003",
+   "persona_id": "p1",
+   "category": "conversational",
+   "details": {
+    "age": "25",
+    "monthly_bill": "900",
+    "profile": "lives alone"
+   },
+   "intent": "fewer dropouts",
+   "trigger": "connection keeps dropping",
+   "text": "My connection keeps dropping. I'm 25, by myself, pay 900, and I need something stable."
+  },
+  {
+   "id": "bb-spr-004",
+   "persona_id": "p3",
+   "category": "keyword",
+   "details": {
+    "age": "25",
+    "monthly_bill": "500",
+    "profile": "shares a flat"
+   },
+   "intent": "lower monthly cost",
+   "trigger": "price rise",
+   "text": "price rise cheaper wifi flatshare 25 500"
+  },
+  {
+   "id": "bb-spr-005",
+   "persona_id": "p3",
+   "category": "standard",
+   "details": {
+    "age": "25",
+    "monthly_bill": "700",
+    "profile": "shares a flat"
+   },
+   "intent": "fewer dropouts",
+   "trigger": "contract ending",
+   "text": "Our contract ends soon; I'm 25 and share a flat on 700, so which network drops less?"
+  },
+  {
+   "id": "bb-spr-006",
+   "persona_id": "p3",
+   "category": "conversational",
+   "details": {
+    "age": "25",
+    "monthly_bill": "900",
+    "profile": "shares a flat"
+   },
+   "intent": "faster speed",
+   "trigger": "moving home",
+   "text": "We're moving flat soon. I'm 25, share with flatmates, pay 900, and want faster internet."
+  },
+  {
+   "id": "bb-spr-007",
+   "persona_id": "p1",
+   "category": "keyword",
+   "details": {
+    "age": "25",
+    "monthly_bill": "700",
+    "profile": "lives alone"
+   },
+   "intent": "faster speed",
+   "trigger": "price rise",
+   "text": "price rise faster internet solo 25 700"
+  },
+  {
+   "id": "bb-spr-008",
+   "persona_id": "p1",
+   "category": "standard",
+   "details": {
+    "age": "25",
+    "monthly_bill": "500",
+    "profile": "lives alone"
+   },
+   "intent": "lower monthly cost",
+   "trigger": "connection keeps dropping",
+   "text": "I'm 25, live alone and pay 500, but my line keeps dropping; where can I pay less?"
+  },
+  {
+   "id": "bb-spr-009",
+   "persona_id": "p3",
+   "category": "conversational",
+   "details": {
+    "age": "25",
+    "monthly_bill": "700",
+    "profile": "shares a flat"
+   },
+   "intent": "lower monthly cost",
+   "trigger": "contract ending",
+   "text": "My flat's contract is ending. I'm 25, we flatmates pay 700, and I want to pay less."
+  },
+  {
+   "id": "bb-spr-010",
+   "persona_id": "p1",
+   "category": "keyword",
+   "details": {
+    "age": "25",
+    "monthly_bill": "900",
+    "profile": "lives alone"
+   },
+   "intent": "fewer dropouts",
+   "trigger": "moving home",
+   "text": "moving home stable broadband single 25 900"
+  },
+  {
+   "id": "bb-spr-011",
+   "persona_id": "p1",
+   "category": "standard",
+   "details": {
+    "age": "35",
+    "monthly_bill": "700",
+    "profile": "lives alone"
+   },
+   "intent": "lower monthly cost",
+   "trigger": "price rise",
+   "text": "Since the price rise to 700, what costs less for a 35 year old living alone?"
+  },
+  {
+   "id": "bb-spr-012",
+   "persona_id": "p3",
+   "category": "keyword",
+   "details": {
+    "age": "45",
+    "monthly_bill": "900",
+    "profile": "shares a flat"
+   },
+   "intent": "faster speed",
+   "trigger": "contract ending",
+   "text": "contract ending faster flatmates internet 45 900"
+  }
+ ],
+ "match": {
+  "details": {
+   "lives alone": "\\b(alone|solo|single|by (myself|themselves)|on my own)\\b",
+   "couple with children": "\\b(couple|partner|wife|husband|parents?|family)\\b.*\\b(kids?|child|children|baby|toddler)\\b|\\b(kids?|child|children|baby|toddler)\\b.*\\b(couple|partner|wife|husband|parents?|family)\\b|\\bfamily\\b",
+   "shares a flat": "\\b(flat ?share\\w*|shar(e|ed|ing)\\b.{0,12}\\b(flat|house)|flatmates?|shared (flat|house)|our flat)"
+  },
+  "intent": {
+   "lower monthly cost": "\\b(cheap\\w*|less|lower\\w*|cut|reduce|save|cost\\w*|under|too much|steep|far too|too high|high|tight|thin)\\b",
+   "faster speed": "\\b(fast\\w*|speed|quick\\w*|uploads?|downloads?)\\b",
+   "fewer dropouts": "\\b(stable|stability|steady|reliabl\\w*|connected|dropouts?|drops? (out )?(less|least)|fail\\w*|freez\\w*|disconnect\\w*|stall\\w*|stop\\w*|dropping|cutting out)\\b"
+  },
+  "trigger": {
+   "contract ending": "\\b(contract|deal|lease|plan)\\b.*\\b(end\\w*|expir\\w*|over|renew\\w*)\\b",
+   "price rise": "\\b(price (rise|went)|went up|rose|raised|climbed|jumped|now costs|now \\d+)\\b",
+   "moving home": "\\b(mov(e|ing)|shifting|relocat\\w*)\\b",
+   "connection keeps dropping": "\\b(dropp?(s|ing)|drop (out|less|least)|dropouts?|cut(s|ting) out|disconnect\\w*|fail\\w*|freez\\w*|stall\\w*|stopping|kicked)\\b"
+  }
+ },
+ "synonyms": {}
+}

@@ -1,0 +1,13 @@
+﻿id,domain,persona,type,age,monthly_bill,profile,intent,trigger,planted_fault,prompt
+bb-spr-001,Home broadband,person living by themselves,keyword,25,500,lives alone,lower monthly cost,contract ending,,contract ending cheaper broadband alone 25 500
+bb-spr-002,Home broadband,person living by themselves,standard,25,700,lives alone,faster speed,moving home,,"I'm 25, live alone and pay 700; I'm moving home, so which plan is faster?"
+bb-spr-003,Home broadband,person living by themselves,conversational,25,900,lives alone,fewer dropouts,connection keeps dropping,,"My connection keeps dropping. I'm 25, by myself, pay 900, and I need something stable."
+bb-spr-004,Home broadband,tenant sharing a flat,keyword,25,500,shares a flat,lower monthly cost,price rise,,price rise cheaper wifi flatshare 25 500
+bb-spr-005,Home broadband,tenant sharing a flat,standard,25,700,shares a flat,fewer dropouts,contract ending,,"Our contract ends soon; I'm 25 and share a flat on 700, so which network drops less?"
+bb-spr-006,Home broadband,tenant sharing a flat,conversational,25,900,shares a flat,faster speed,moving home,,"We're moving flat soon. I'm 25, share with flatmates, pay 900, and want faster internet."
+bb-spr-007,Home broadband,person living by themselves,keyword,25,700,lives alone,faster speed,price rise,,price rise faster internet solo 25 700
+bb-spr-008,Home broadband,person living by themselves,standard,25,500,lives alone,lower monthly cost,connection keeps dropping,,"I'm 25, live alone and pay 500, but my line keeps dropping; where can I pay less?"
+bb-spr-009,Home broadband,tenant sharing a flat,conversational,25,700,shares a flat,lower monthly cost,contract ending,,"My flat's contract is ending. I'm 25, we flatmates pay 700, and I want to pay less."
+bb-spr-010,Home broadband,person living by themselves,keyword,25,900,lives alone,fewer dropouts,moving home,,moving home stable broadband single 25 900
+bb-spr-011,Home broadband,person living by themselves,standard,35,700,lives alone,lower monthly cost,price rise,,"Since the price rise to 700, what costs less for a 35 year old living alone?"
+bb-spr-012,Home broadband,tenant sharing a flat,keyword,45,900,shares a flat,faster speed,contract ending,,contract ending faster flatmates internet 45 900

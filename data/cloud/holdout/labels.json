@@ -1,0 +1,18 @@
+[
+ {
+  "prompt_id": "cloud-hol-005",
+  "check": "missing_detail"
+ },
+ {
+  "prompt_id": "cloud-hol-006",
+  "check": "wrong_detail"
+ },
+ {
+  "prompt_id": "cloud-hol-007",
+  "check": "missing_trigger"
+ },
+ {
+  "prompt_id": "cloud-hol-008",
+  "check": "contradiction"
+ }
+]

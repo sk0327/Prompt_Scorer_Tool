@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt Quality Scorer: report</title>
+<style>
+:root{--bg:#f6f4ef;--panel:#fcfbf8;--ink:#1c1b19;--mute:#6f6b63;--line:#dedad0;--accent:#1f5c5a;--bad:#a8431f;--badbg:#f3e3da;--okbg:#e1ece9;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:-apple-system,"Segoe UI",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#161614;--panel:#1d1d1a;--ink:#ecebe5;--mute:#9a968b;--line:#34332e;--accent:#6fb5ae;--bad:#e08a62;--badbg:#3a2a22;--okbg:#1f3331}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--sans)}
+main{max-width:1040px;margin:0 auto;padding:40px 24px 80px}
+.eyebrow{font:600 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+h1{font:400 34px/1.15 var(--serif);margin:6px 0 4px;letter-spacing:-.01em}
+.meta{color:var(--mute);font-size:13px}.meta b{color:var(--ink);font-weight:600}
+h2{font:600 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:40px 0 12px;display:flex;gap:12px;align-items:center}
+h2:after{content:"";flex:1;border-top:1px solid var(--line)}
+.scores{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border:1px solid var(--line);background:var(--panel);border-radius:6px}
+.score{padding:18px 18px 16px;border-right:1px solid var(--line)}.score:last-child{border-right:0}
+.score .n{font:400 40px/1 var(--serif);font-variant-numeric:tabular-nums}.score .l{margin-top:8px;font-size:12.5px;color:var(--mute)}
+.bar{height:3px;background:var(--line);margin-top:12px;border-radius:2px}.bar i{display:block;height:100%;background:var(--accent);border-radius:2px}
+.score.skip .n{font-size:20px;color:var(--mute);padding:10px 0 9px}
+.eval{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border:1px solid var(--line);background:var(--panel);border-radius:6px}
+.eval>div{padding:16px 18px;border-right:1px solid var(--line)}.eval>div:last-child{border:0}
+.eval .big{font:400 28px/1.1 var(--serif);font-variant-numeric:tabular-nums}.eval .sub{color:var(--mute);font-size:12.5px;margin-top:4px}
+.ids{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
+.id{font:12px var(--mono);padding:2px 7px;border:1px solid var(--line);border-radius:3px;background:var(--bg);cursor:pointer;color:var(--ink)}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.tabs button,.chip{font:500 12.5px var(--sans);padding:6px 12px;border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:999px;cursor:pointer}
+.tabs button[aria-pressed=true],.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=search]{font:13px var(--sans);padding:6px 12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:6px;min-width:220px;margin-left:auto}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+th{font:600 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
+td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}tr.row{cursor:pointer}tr.row:hover td{background:var(--bg)}
+td.id1{font:12.5px var(--mono);white-space:nowrap}.check{font:12px var(--mono);color:var(--accent)}
+.tag{font:600 10.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:3px;white-space:nowrap}
+.tag.ok{background:var(--okbg);color:var(--accent)}.tag.bad{background:var(--badbg);color:var(--bad)}.tag.n{background:var(--bg);color:var(--mute);border:1px solid var(--line)}
+tr.open td{background:var(--bg);border-bottom:1px solid var(--line)}
+.detail{display:grid;grid-template-columns:1.6fr 1fr;gap:28px}.detail q{font:400 19px/1.45 var(--serif);quotes:none;display:block}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:12.5px;align-content:start}.kv dt{color:var(--mute)}.kv dd{margin:0;font-family:var(--mono)}
+.empty{padding:28px;text-align:center;color:var(--mute)}.note{margin-top:10px;color:var(--mute);font-size:12.5px}
+@media(max-width:720px){.eval{grid-template-columns:1fr}.eval>div{border-right:0;border-bottom:1px solid var(--line)}.detail{grid-template-columns:1fr}input[type=search]{margin-left:0;width:100%}}
+</style></head><body><main>
+<div class="eyebrow">Prompt Quality Scorer</div>
+<h1 id="title"></h1><div class="meta" id="meta"></div>
+<h2>Scores</h2><div class="scores" id="scores"></div>
+<div id="evalWrap"><h2>Against planted faults</h2><div class="eval" id="eval"></div></div>
+<h2>Review</h2>
+<div class="toolbar"><div class="tabs"><button data-tab="findings" aria-pressed="true">Findings</button> <button data-tab="prompts" aria-pressed="false">All prompts</button></div><div id="chips"></div><input type="search" id="q" placeholder="Search id or text"></div>
+<div id="out"></div>
+<p class="note">Scores are averaged across domains: each is the share of prompts with no finding. Synthetic data only. Planted-fault markers appear only when a labels file exists.</p>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById("data").textContent);
+const P=Object.fromEntries(D.set.prompts.map(p=>[p.id,p]));
+const persona=Object.fromEntries(D.set.personas.map(p=>[p.id,p.description]));
+const LAB=D.labels||[];const faulty=new Set(LAB.map(l=>l.prompt_id));
+const planted=new Set(LAB.map(l=>l.prompt_id+"|"+l.check));
+const NAMES={persona_use:"Persona use",intent_trigger:"Intent and trigger",repetition:"Repetition",spread:"Spread",similarity:"Similarity"};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+let tab="findings",chip="all",open=null;
+document.getElementById("title").textContent=D.set.subject+": "+D.name+" set";
+document.getElementById("meta").innerHTML="<b>"+D.set.prompts.length+"</b> prompts · <b>"+D.set.personas.length+"</b> personas · <b>"+D.results.findings.length+"</b> findings · language "+D.set.language;
+const sc=document.getElementById("scores");
+Object.keys(NAMES).forEach(k=>{const s=D.results.scores[k];const d=el("div","score"+(s===undefined?" skip":""));
+d.append(el("div","n",s===undefined?"skipped":s.toFixed(2)),el("div","l",NAMES[k]));
+if(s!==undefined){const b=el("div","bar"),i=el("i");i.style.width=(s*100)+"%";b.append(i);d.append(b)}sc.append(d)});
+function idChips(list){const w=el("div","ids");list.forEach(i=>{const c=el("span","id",i);c.onclick=()=>jump(i.split(" ")[0]);w.append(c)});return w}
+if(!LAB.length||!D.evaluation){document.getElementById("evalWrap").remove()}else{const E=D.evaluation,ev=document.getElementById("eval");
+const a=el("div");a.append(el("div","big",E.found+" of "+E.planted),el("div","sub","planted faults found"));
+const b=el("div");b.append(el("div","big",String(E.missed.length)),el("div","sub","missed"),idChips(E.missed));
+const c=el("div");c.append(el("div","big",String(E.clean_wrongly_flagged.length)),el("div","sub","clean prompts wrongly flagged"),idChips(E.clean_wrongly_flagged));ev.append(a,b,c)}
+function jump(id){tab="prompts";chip="all";document.getElementById("q").value=id;open=id;sync();render()}
+function tagFor(f){if(!LAB.length||!f.prompt_id)return null;return planted.has(f.prompt_id+"|"+f.check)?["ok","planted"]:faulty.has(f.prompt_id)?["n","other fault"]:["bad","clean prompt"]}
+function detail(p,notes){const w=el("div","detail"),l=el("div");l.append(el("q",null,p.text));
+if(notes.length){const n=el("div","note");n.textContent=notes.join("  ·  ");l.append(n)}
+const kv=el("dl","kv");[["domain",p.domain||""],["persona",persona[p.persona_id]],["type",p.category],["intent",p.intent],["trigger",p.trigger],...Object.entries(p.details)].forEach(([k,v])=>{kv.append(el("dt",null,k),el("dd",null,v))});w.append(l,kv);return w}
+function chipsRender(){const box=document.getElementById("chips");box.innerHTML="";const keys=["all",...Object.keys(NAMES)];keys.forEach(k=>{const c=el("button","chip",k==="all"?"All":NAMES[k]);c.setAttribute("aria-pressed",chip===k);c.onclick=()=>{chip=k;chipsRender();render()};box.append(c," ")})}
+function sync(){document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.tab===tab))}
+function render(){const q=document.getElementById("q").value.toLowerCase(),out=document.getElementById("out");out.innerHTML="";
+const bad=D.results.findings;
+let rows=tab==="findings"?bad.map(f=>({id:f.prompt_id,checks:[f.check],msg:f.message,f})):D.set.prompts.map(p=>({id:p.id,checks:bad.filter(f=>f.prompt_id===p.id).map(f=>f.check),msg:""}));
+rows=rows.filter(r=>(chip==="all"||r.checks.includes(chip))&&(!q||(r.id||"").toLowerCase().includes(q)||(r.id&&P[r.id].text.toLowerCase().includes(q))||r.msg.toLowerCase().includes(q)));
+if(!rows.length){out.append(el("div","empty","Nothing matches."));return}
+const t=el("table"),h=el("tr");(tab==="findings"?["Prompt","Check","Finding",""]:["Prompt","Persona","Prompt text","Flags"]).forEach(x=>h.append(el("th",null,x)));t.append(h);
+rows.forEach(r=>{const tr=el("tr","row"+(open===r.id&&r.id?" open":""));const p=r.id?P[r.id]:null;
+if(tab==="findings"){tr.append(el("td","id1",r.id||"whole set"),el("td"),el("td",null,r.msg),el("td"));tr.children[1].append(el("span","check",r.f.check));const g=tagFor(r.f);if(g)tr.children[3].append(el("span","tag "+g[0],g[1]))}
+else{tr.append(el("td","id1",r.id),el("td",null,persona[p.persona_id]),el("td",null,p.text),el("td"));r.checks.forEach(c=>{tr.children[3].append(el("span","tag "+(faulty.has(r.id)?"n":"bad"),c)," ")})}
+if(p)tr.onclick=()=>{open=open===r.id?null:r.id;render()};t.append(tr);
+if(p&&open===r.id){const d=el("tr","open"),td=el("td");td.colSpan=4;td.append(detail(p,bad.filter(f=>f.prompt_id===r.id).map(f=>f.check+": "+f.message)));d.append(td);t.append(d)}});
+out.append(t)}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;sync();render()});
+document.getElementById("q").oninput=render;chipsRender();render();
+</script></body></html>

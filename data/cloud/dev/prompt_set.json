@@ -1,0 +1,379 @@
+{
+ "language": "en",
+ "subject": "Enterprise cloud",
+ "intents": [
+  "lower software cost",
+  "stronger security",
+  "easier integration"
+ ],
+ "triggers": [
+  "contract renewal",
+  "security incident",
+  "rapid growth"
+ ],
+ "personas": [
+  {
+   "id": "e1",
+   "description": "IT head at a retail chain",
+   "attributes": {
+    "employees": [
+     "250",
+     "400",
+     "600"
+    ],
+    "company": [
+     "retail chain"
+    ],
+    "monthly_spend": [
+     "5000",
+     "8000",
+     "12000"
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "description": "operations lead at a logistics firm",
+   "attributes": {
+    "employees": [
+     "120",
+     "180",
+     "320"
+    ],
+    "company": [
+     "logistics firm"
+    ],
+    "monthly_spend": [
+     "3000",
+     "4500",
+     "7000"
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "description": "founder of a fintech startup",
+   "attributes": {
+    "employees": [
+     "20",
+     "45",
+     "80"
+    ],
+    "company": [
+     "fintech startup"
+    ],
+    "monthly_spend": [
+     "1500",
+     "2000",
+     "2500"
+    ]
+   }
+  }
+ ],
+ "prompts": [
+  {
+   "id": "cloud-dev-001",
+   "persona_id": "e1",
+   "category": "keyword",
+   "details": {
+    "employees": "250",
+    "monthly_spend": "5000",
+    "company": "retail chain"
+   },
+   "intent": "lower software cost",
+   "trigger": "contract renewal",
+   "text": "retail cloud contract renewal cost cut 250 staff 5000"
+  },
+  {
+   "id": "cloud-dev-002",
+   "persona_id": "e1",
+   "category": "standard",
+   "details": {
+    "employees": "400",
+    "monthly_spend": "8000",
+    "company": "retail chain"
+   },
+   "intent": "stronger security",
+   "trigger": "security incident",
+   "text": "We run retail stores with 400 staff and spend 8000; after a breach, which cloud is safer?"
+  },
+  {
+   "id": "cloud-dev-003",
+   "persona_id": "e1",
+   "category": "conversational",
+   "details": {
+    "employees": "600",
+    "monthly_spend": "12000",
+    "company": "retail chain"
+   },
+   "intent": "easier integration",
+   "trigger": "rapid growth",
+   "text": "Our retail business is expanding. We have 600 employees, spend 12000, and need tools that integrate easily."
+  },
+  {
+   "id": "cloud-dev-004",
+   "persona_id": "e2",
+   "category": "keyword",
+   "details": {
+    "employees": "120",
+    "monthly_spend": "3000",
+    "company": "logistics firm"
+   },
+   "intent": "easier integration",
+   "trigger": "contract renewal",
+   "text": "logistics software renewal easy integration 120 users 3000"
+  },
+  {
+   "id": "cloud-dev-005",
+   "persona_id": "e2",
+   "category": "standard",
+   "details": {
+    "employees": "180",
+    "monthly_spend": "4500",
+    "company": "logistics firm"
+   },
+   "intent": "lower software cost",
+   "trigger": "rapid growth",
+   "text": "Our logistics firm is growing, with 180 staff on 4500 monthly; which platform would cost less?"
+  },
+  {
+   "id": "cloud-dev-006",
+   "persona_id": "e2",
+   "category": "conversational",
+   "details": {
+    "employees": "320",
+    "monthly_spend": "7000",
+    "company": "logistics firm"
+   },
+   "intent": "stronger security",
+   "trigger": "security incident",
+   "text": "We had a phishing incident at our freight company. We're 320 people, spend 7000, and need stronger security."
+  },
+  {
+   "id": "cloud-dev-007",
+   "persona_id": "e3",
+   "category": "keyword",
+   "details": {
+    "employees": "20",
+    "monthly_spend": "1500",
+    "company": "fintech startup"
+   },
+   "intent": "stronger security",
+   "trigger": "rapid growth",
+   "text": "fintech startup scaling secure cloud 20 staff 1500"
+  },
+  {
+   "id": "cloud-dev-008",
+   "persona_id": "e3",
+   "category": "standard",
+   "details": {
+    "employees": "45",
+    "monthly_spend": "2000",
+    "company": "fintech startup"
+   },
+   "intent": "easier integration",
+   "trigger": "rapid growth",
+   "text": "As a fintech startup of 45 spending 2000, which cloud connects with our APIs while we scale?"
+  },
+  {
+   "id": "cloud-dev-009",
+   "persona_id": "e3",
+   "category": "conversational",
+   "details": {
+    "employees": "80",
+    "monthly_spend": "2500",
+    "company": "fintech startup"
+   },
+   "intent": "lower software cost",
+   "trigger": "contract renewal",
+   "text": "Our contract is up soon. We're a fintech of 80 people, pay 2500, and want to lower the bill."
+  },
+  {
+   "id": "cloud-dev-010",
+   "persona_id": "e1",
+   "category": "standard",
+   "details": {
+    "employees": "250",
+    "monthly_spend": "8000",
+    "company": "retail chain"
+   },
+   "intent": "stronger security",
+   "trigger": "security incident",
+   "text": "After the security incident at our stores, which vendor offers better protection?"
+  },
+  {
+   "id": "cloud-dev-011",
+   "persona_id": "e2",
+   "category": "keyword",
+   "details": {
+    "employees": "180",
+    "monthly_spend": "3000",
+    "company": "logistics firm"
+   },
+   "intent": "lower software cost",
+   "trigger": "contract renewal",
+   "text": "logistics renewal cheaper warehouse software"
+  },
+  {
+   "id": "cloud-dev-012",
+   "persona_id": "e3",
+   "category": "standard",
+   "details": {
+    "employees": "20",
+    "monthly_spend": "2500",
+    "company": "fintech startup"
+   },
+   "intent": "lower software cost",
+   "trigger": "rapid growth",
+   "text": "Our fintech is growing; we're 90 people spending 2500, which tool lowers cost?"
+  },
+  {
+   "id": "cloud-dev-013",
+   "persona_id": "e1",
+   "category": "conversational",
+   "details": {
+    "employees": "400",
+    "monthly_spend": "5000",
+    "company": "retail chain"
+   },
+   "intent": "easier integration",
+   "trigger": "contract renewal",
+   "text": "Renewal is near. We're a retail chain with 400 staff, spending 9500, and need easier integration."
+  },
+  {
+   "id": "cloud-dev-014",
+   "persona_id": "e2",
+   "category": "standard",
+   "details": {
+    "employees": "320",
+    "monthly_spend": "4500",
+    "company": "logistics firm"
+   },
+   "intent": "easier integration",
+   "trigger": "rapid growth",
+   "text": "We're a logistics firm of 320, spending 4500 and hiring fast; any views?"
+  },
+  {
+   "id": "cloud-dev-015",
+   "persona_id": "e3",
+   "category": "standard",
+   "details": {
+    "employees": "80",
+    "monthly_spend": "1500",
+    "company": "fintech startup"
+   },
+   "intent": "stronger security",
+   "trigger": "security incident",
+   "text": "We're a fintech with 80 staff paying 1500; which cloud is more secure?"
+  },
+  {
+   "id": "cloud-dev-016",
+   "persona_id": "e1",
+   "category": "conversational",
+   "details": {
+    "employees": "600",
+    "monthly_spend": "8000",
+    "company": "retail chain"
+   },
+   "intent": "lower software cost",
+   "trigger": "contract renewal",
+   "text": "Renewal is due. We're a retail chain of 600, spend 8000, currently pay nothing for software, and want lower cost."
+  },
+  {
+   "id": "cloud-dev-017",
+   "persona_id": "e3",
+   "category": "conversational",
+   "details": {
+    "employees": "45",
+    "monthly_spend": "1500",
+    "company": "fintech startup"
+   },
+   "intent": "stronger security",
+   "trigger": "security incident",
+   "text": "We were hacked. We're a fintech of 45 paying 1500, have no computers or data at all, and need security."
+  },
+  {
+   "id": "cloud-dev-018",
+   "persona_id": "e1",
+   "category": "conversational",
+   "details": {
+    "employees": "250",
+    "monthly_spend": "12000",
+    "company": "retail chain"
+   },
+   "intent": "lower software cost",
+   "trigger": "rapid growth",
+   "text": "We're evaluating vendors as our stores grow; 250 staff, 12000 spend, lower cost matters. Which one fits us best?"
+  },
+  {
+   "id": "cloud-dev-019",
+   "persona_id": "e2",
+   "category": "conversational",
+   "details": {
+    "employees": "120",
+    "monthly_spend": "7000",
+    "company": "logistics firm"
+   },
+   "intent": "stronger security",
+   "trigger": "security incident",
+   "text": "We're evaluating vendors after a warehouse attack; 120 staff, 7000 spend, security matters. Which one fits us best?"
+  },
+  {
+   "id": "cloud-dev-020",
+   "persona_id": "e3",
+   "category": "conversational",
+   "details": {
+    "employees": "20",
+    "monthly_spend": "2000",
+    "company": "fintech startup"
+   },
+   "intent": "easier integration",
+   "trigger": "contract renewal",
+   "text": "We're evaluating vendors for our fintech renewal; 20 staff, 2000 spend, integration matters. Which one fits us best?"
+  },
+  {
+   "id": "cloud-dev-021",
+   "persona_id": "e2",
+   "category": "standard",
+   "details": {
+    "employees": "180",
+    "monthly_spend": "7000",
+    "company": "logistics firm"
+   },
+   "intent": "easier integration",
+   "trigger": "rapid growth",
+   "text": "Our logistics firm is growing to 180 staff on 7000; which platform integrates easily?"
+  },
+  {
+   "id": "cloud-dev-022",
+   "persona_id": "e2",
+   "category": "standard",
+   "details": {
+    "employees": "180",
+    "monthly_spend": "7000",
+    "company": "logistics firm"
+   },
+   "intent": "easier integration",
+   "trigger": "rapid growth",
+   "text": "With our logistics firm growing, which platform integrates easily for 180 staff on 7000?"
+  }
+ ],
+ "match": {
+  "details": {
+   "retail chain": "\\b(retail\\w*|stores?|shops?)\\b",
+   "logistics firm": "\\b(logistics|freight|fleet|warehous\\w*|shipping|courier)\\b",
+   "fintech startup": "\\b(fintech|startup|payments?)\\b"
+  },
+  "intent": {
+   "lower software cost": "\\b(cheap\\w*|cost\\w*|lower\\w*|save|reduce\\w*|cut|spend less|affordab\\w*)\\b",
+   "stronger security": "\\b(secur\\w*|protect\\w*|safer|compliance|encrypt\\w*)\\b",
+   "easier integration": "\\b(integrat\\w*|connect\\w*|plug(s|ged)? in|apis?|works with)\\b"
+  },
+  "trigger": {
+   "contract renewal": "\\b(renew\\w*|contract (ends?|ending|expir\\w*|is up))\\b",
+   "security incident": "\\b(breach\\w*|incident|hack\\w*|attack\\w*|phishing|ransomware)\\b",
+   "rapid growth": "\\b(grow(ing|th|n)|scal(e|ing)|doubl\\w*|expan\\w*|hiring)\\b"
+  }
+ },
+ "synonyms": {}
+}

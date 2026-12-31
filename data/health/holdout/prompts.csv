@@ -1,0 +1,9 @@
+﻿id,domain,persona,type,age,care_budget,patient,intent,trigger,planted_fault,prompt
+health-hol-001,Healthcare,adult managing a chronic condition,keyword,51,5000,managing diabetes,shorter waiting time,new diagnosis,,diabetes diagnosed quicker appointment age 51 budget 5000
+health-hol-002,Healthcare,expecting parent,standard,35,60000,expecting a baby,lower treatment cost,surgery advised,,"I'm pregnant, 35, with 60000, and surgery is advised; which hospital is cheaper?"
+health-hol-003,Healthcare,adult caring for a parent,conversational,33,75000,caring for a parent,specialist access,moved city,,"We moved last month. I look after my mother, I'm 33, have 75000, and need a cardiologist."
+health-hol-004,Healthcare,adult managing a chronic condition,keyword,58,9000,managing diabetes,lower treatment cost,moved city,,moved city diabetes affordable clinic 58 9000
+health-hol-005,Healthcare,expecting parent,standard,31,40000,expecting a baby,specialist access,new diagnosis,missing_detail,"After a new diagnosis, which obstetrician should I go and see?"
+health-hol-006,Healthcare,adult caring for a parent,standard,54,20000,caring for a parent,shorter waiting time,surgery advised,wrong_detail,"My father needs an operation; I'm 45 with 20000, who can see him sooner?"
+health-hol-007,Healthcare,adult managing a chronic condition,standard,42,15000,managing diabetes,specialist access,surgery advised,missing_trigger,"I'm diabetic, 42, with 15000; which specialist is a good choice?"
+health-hol-008,Healthcare,expecting parent,conversational,26,90000,expecting a baby,lower treatment cost,new diagnosis,contradiction,"I was diagnosed recently. I'm 26, pregnant, have 90000, no money at all to spend, and want cheaper care."

@@ -1,0 +1,30 @@
+﻿id,domain,persona,type,age,monthly_bill,profile,intent,trigger,planted_fault,prompt
+bb-dev-001,Home broadband,person living by themselves,keyword,25,700,lives alone,lower monthly cost,contract ending,,"cheaper broadband contract ending, age 25, alone, paying 700"
+bb-dev-002,Home broadband,person living by themselves,keyword,35,900,lives alone,faster speed,moving home,,moving home faster wifi single 35 budget 900
+bb-dev-003,Home broadband,person living by themselves,keyword,45,500,lives alone,fewer dropouts,connection keeps dropping,,broadband keeps dropping stable plan solo 45 500
+bb-dev-004,Home broadband,parent in a couple with children,keyword,35,1200,couple with children,lower monthly cost,contract ending,,"family broadband contract ending cheaper, kids, age 35, 1200"
+bb-dev-005,Home broadband,parent in a couple with children,keyword,45,1500,couple with children,faster speed,price rise,,price rise faster wifi couple children 45 1500
+bb-dev-006,Home broadband,parent in a couple with children,keyword,25,900,couple with children,fewer dropouts,moving home,,moving home reliable broadband parents 25 kids 900
+bb-dev-007,Home broadband,tenant sharing a flat,keyword,25,500,shares a flat,lower monthly cost,moving home,,moving home cheaper flatshare wifi 25 bill 500
+bb-dev-008,Home broadband,tenant sharing a flat,keyword,35,700,shares a flat,faster speed,contract ending,,contract ending faster internet shared flat 35 700
+bb-dev-009,Home broadband,tenant sharing a flat,keyword,45,900,shares a flat,fewer dropouts,connection keeps dropping,,flatmates connection dropping reliable broadband 45 900
+bb-dev-010,Home broadband,person living by themselves,standard,25,700,lives alone,lower monthly cost,contract ending,missing_detail,"My contract is ending and I live alone, so where can I find a cheaper plan?"
+bb-dev-011,Home broadband,parent in a couple with children,keyword,35,900,couple with children,faster speed,moving home,missing_detail,moving home faster family wifi kids
+bb-dev-012,Home broadband,tenant sharing a flat,conversational,25,500,shares a flat,fewer dropouts,connection keeps dropping,missing_detail,Our internet keeps dropping and everyone is annoyed. Which provider is more reliable?
+bb-dev-013,Home broadband,person living by themselves,standard,35,900,lives alone,lower monthly cost,price rise,wrong_detail,"After a price rise I pay 1900; I'm 35 and live alone, so what costs less?"
+bb-dev-014,Home broadband,parent in a couple with children,conversational,45,1200,couple with children,lower monthly cost,contract ending,wrong_detail,"Our contract ends soon. I'm 54, my partner and I have kids, pay 1200 and want cheaper."
+bb-dev-015,Home broadband,tenant sharing a flat,standard,45,700,shares a flat,faster speed,moving home,wrong_detail,"I'm 45, moving in with my wife and children on 700; which plan is faster?"
+bb-dev-016,Home broadband,person living by themselves,conversational,25,900,lives alone,faster speed,contract ending,missing_intent,"My contract ends soon. I'm 25, live alone and pay 900. Thoughts?"
+bb-dev-017,Home broadband,parent in a couple with children,standard,35,700,couple with children,lower monthly cost,price rise,missing_intent,"Our price just went up; I'm 35, with a partner and kids, paying 700, so what now?"
+bb-dev-018,Home broadband,person living by themselves,conversational,45,500,lives alone,lower monthly cost,moving home,missing_trigger,"I'm 45, live alone and pay 500, and I would like a cheaper plan."
+bb-dev-019,Home broadband,tenant sharing a flat,standard,25,900,shares a flat,faster speed,connection keeps dropping,missing_trigger,"I'm 25, share a flat and we pay 900; which plan gives us faster speed?"
+bb-dev-020,Home broadband,person living by themselves,conversational,25,700,lives alone,lower monthly cost,contract ending,contradiction,"My contract ends Friday. I'm 25, live alone, pay 700, and my three kids want it cheaper."
+bb-dev-021,Home broadband,parent in a couple with children,conversational,35,900,couple with children,fewer dropouts,connection keeps dropping,contradiction,"It keeps dropping. I'm 35 with a partner and kids, paying 900, though we've never had internet."
+bb-dev-022,Home broadband,tenant sharing a flat,conversational,45,500,shares a flat,lower monthly cost,price rise,contradiction,"The price rose to 500. I'm 45, share a flat, live completely alone and want to pay less."
+bb-dev-023,Home broadband,person living by themselves,conversational,35,900,lives alone,lower monthly cost,contract ending,repetition,"I'm torn between staying and leaving as my contract ends; I'm 35, alone, on 900, wanting cheaper. Which provider is best?"
+bb-dev-024,Home broadband,person living by themselves,conversational,45,700,lives alone,faster speed,price rise,repetition,"I'm torn between two faster plans after a price rise; I'm 45, alone, on 700. Which provider is best?"
+bb-dev-025,Home broadband,person living by themselves,conversational,25,500,lives alone,fewer dropouts,connection keeps dropping,repetition,"I'm torn between fibre and 5G since mine keeps dropping; I'm 25, solo, on 500. Which provider is best?"
+bb-dev-026,Home broadband,parent in a couple with children,standard,35,1200,couple with children,lower monthly cost,contract ending,similarity,"Our contract is ending; I'm 35, with a partner and kids on 1200, how do we pay less?"
+bb-dev-027,Home broadband,parent in a couple with children,standard,35,1200,couple with children,lower monthly cost,contract ending,similarity,"As our deal expires, how can my partner, kids and I, aged 35, cut our 1200 bill?"
+bb-dev-028,Home broadband,tenant sharing a flat,standard,25,900,shares a flat,faster speed,moving home,similarity,"We're moving our flatshare; I'm 25 and we pay 900, can we get quicker internet?"
+bb-dev-029,Home broadband,tenant sharing a flat,standard,25,900,shares a flat,faster speed,moving home,similarity,"With our shared flat relocating, is faster broadband possible for 900 if I'm 25?"

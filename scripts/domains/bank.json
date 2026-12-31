@@ -1,0 +1,82 @@
+{
+ "code": "bank",
+ "subject": "Retail banking",
+ "money": "monthly_income",
+ "profile": "customer",
+ "intents": [
+  "lower loan rate",
+  "higher savings return",
+  "fewer bank charges"
+ ],
+ "triggers": [
+  "buying a home",
+  "rate change",
+  "job change",
+  "new charges"
+ ],
+ "personas": [
+  {
+   "id": "b1",
+   "description": "salaried professional",
+   "profile_value": "salaried employee",
+   "ages": [
+    28,
+    34,
+    39
+   ],
+   "money": [
+    60000,
+    80000,
+    120000
+   ]
+  },
+  {
+   "id": "b2",
+   "description": "small business owner",
+   "profile_value": "business owner",
+   "ages": [
+    37,
+    44,
+    52
+   ],
+   "money": [
+    90000,
+    150000,
+    250000
+   ]
+  },
+  {
+   "id": "b3",
+   "description": "retired account holder",
+   "profile_value": "retired",
+   "ages": [
+    62,
+    68,
+    73
+   ],
+   "money": [
+    30000,
+    45000,
+    55000
+   ]
+  }
+ ],
+ "match": {
+  "details": {
+   "salaried employee": "\\b(salaried|salary|employee|employed|i work at|my job)\\b",
+   "business owner": "\\b(business|shop owner|self.employed|entrepreneur|my (shop|firm|company))\\b",
+   "retired": "\\b(retired|retiree|pension\\w*)\\b"
+  },
+  "intent": {
+   "lower loan rate": "\\b((lower|cheaper|reduce\\w*|cut) (\\w+ ){0,3}(loan|emi|interest)|(loan|emi|interest)( \\w+){0,3} (lower|cheaper|less|down)|cheaper loan|lower emi)\\b",
+   "higher savings return": "\\b((higher|better|more) (\\w+ ){0,2}(returns?|interest on|savings)|savings? (\\w+ ){0,4}(more|better|higher)|earn more)\\b",
+   "fewer bank charges": "\\b(charges?|fees?|zero.balance|penalt\\w*)\\b.{0,60}\\b(fewer|less|lower|no|avoid|free|stop|zero|cut)\\b|\\b(fewer|less|lower|no|avoid|free|stop|zero|cut)\\b.{0,40}\\b(charges?|fees?|penalt\\w*)\\b"
+  },
+  "trigger": {
+   "buying a home": "\\b(buy(ing)?|purchas\\w*)\\b.{0,20}\\b(home|house|flat|apartment)\\b|\\b(home|house|flat) (purchase|buying|loan)\\b",
+   "rate change": "\\b(rates? (rose|went up|jumped|changed|change|cut|dropped|fell|hike\\w*|revision)|repo)\\b",
+   "job change": "\\b(new job|job change|changed jobs|switched (jobs|employers)|new employer)\\b",
+   "new charges": "\\b(new charges?|new fees?|started charging|hidden (charges?|fees?)|charged me)\\b"
+  }
+ }
+}

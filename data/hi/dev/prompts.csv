@@ -1,0 +1,17 @@
+﻿id,domain,persona,type,age,annual_budget,household,intent,trigger,planted_fault,prompt
+hi-dev-001,Health insurance,single young adult,keyword,24,8000,single adult,lower premium,job change,,"single 24 budget 8000 cheaper health plan, new job"
+hi-dev-002,Health insurance,single young adult,standard,29,12000,single adult,cashless hospitals,policy renewal due,,"I'm single, 29, with a 12000 budget; my renewal is coming, so which insurer has the most cashless hospitals?"
+hi-dev-003,Health insurance,single young adult,conversational,35,18000,single adult,wider coverage,premium hike,,"My premium went up again. I'm single, 35, can spend 18000, and I want wider coverage for it."
+hi-dev-004,Health insurance,family with children,keyword,36,20000,family with children,wider coverage,new baby,,"family with kids 36 budget 20000 better coverage, newborn"
+hi-dev-005,Health insurance,family with children,standard,41,30000,family with children,lower premium,policy renewal due,,"With two kids and a 30000 budget at 41, how can I get a lower premium at renewal?"
+hi-dev-006,Health insurance,family with children,conversational,46,40000,family with children,cashless hospitals,job change,,"I started a new job and my family needs cover. I'm 46, can spend 40000, and want cashless hospitals near us."
+hi-dev-007,Health insurance,senior couple,keyword,61,25000,senior couple,wider coverage,policy renewal due,,senior couple 61 budget 25000 wider coverage renewal
+hi-dev-008,Health insurance,senior couple,standard,66,35000,senior couple,lower premium,premium hike,,"My wife and I are retired, I'm 66 with a 35000 budget; after the premium hike, how can we pay less?"
+hi-dev-009,Health insurance,senior couple,conversational,71,45000,senior couple,cashless hospitals,new baby,,"Our son just had a newborn and we want to be near him. I'm 71, my wife and I can spend 45000, and cashless hospitals matter."
+hi-dev-010,Health insurance,family with children,standard,36,30000,family with children,wider coverage,policy renewal due,missing_detail,My renewal is due and I want wider coverage for my family; which plan is best?
+hi-dev-011,Health insurance,single young adult,conversational,29,12000,single adult,lower premium,premium hike,wrong_detail,"My premium hike hurt, I'm single and 49 with a 12000 budget, so I need something lower."
+hi-dev-012,Health insurance,senior couple,standard,61,35000,senior couple,wider coverage,new baby,missing_intent,"My wife and I are retired, I'm 61 with a 35000 budget, and a newborn just joined the family; any advice?"
+hi-dev-013,Health insurance,family with children,standard,41,20000,family with children,lower premium,job change,missing_trigger,I'm 41 with kids and a 20000 budget; which family plan is cheapest?
+hi-dev-014,Health insurance,single young adult,conversational,35,18000,single adult,cashless hospitals,policy renewal due,contradiction,"My renewal is coming. I'm single, 35, can spend 18000, and I need cashless hospitals for my wife and three kids."
+hi-dev-015,Health insurance,family with children,standard,46,40000,family with children,wider coverage,premium hike,similarity,"After the premium hike, I'm 46 with kids and 40000 to spend; which plan has wider coverage?"
+hi-dev-016,Health insurance,family with children,standard,46,40000,family with children,wider coverage,premium hike,similarity,"Since the premium hike, I'm 46 with children and 40000 to spend; which insurer offers broader coverage?"

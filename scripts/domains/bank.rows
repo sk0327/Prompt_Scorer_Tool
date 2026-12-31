@@ -1,0 +1,30 @@
+dev|b1|k|28|60000|0|0||home loan lower interest salaried 28 income 60000
+dev|b1|s|34|80000|1|2||I changed jobs, I'm salaried, 34, earning 80000; where do savings earn better returns?
+dev|b1|c|39|120000|2|3||My bank started charging me for transfers. I'm a salaried employee, 39, on 120000, and want no such fees.
+dev|b2|k|37|90000|2|3||business owner 37 income 90000 avoid new charges
+dev|b2|s|44|150000|0|1||As a business owner aged 44 making 150000, can I get a cheaper loan after the rate change?
+dev|b2|c|52|250000|1|0||We are buying a house next year. I run a business, I'm 52, make 250000, and want higher returns on the deposit.
+dev|b3|k|62|30000|1|1||retired 62 pension 30000 higher returns rate change
+dev|b3|s|68|45000|2|3||I'm retired, 68, on 45000 a month; which bank lets me avoid these new fees?
+dev|b3|c|73|55000|0|0||My daughter is buying a flat and I'm co-signing. I'm retired, 73, get 55000, and hope for a lower EMI.
+dev|b1|k|28|80000|0|0|missing_detail|home loan lower interest salaried 28
+dev|b2|s|44|90000|1|1|missing_detail|After the rate change I want better returns on savings for my business; any suggestions?
+dev|b1|s|34|60000|2|3|wrong_detail|New fees appeared; I'm a salaried employee aged 43 earning 60000, so which bank has no charges?
+dev|b3|c|62|45000|1|1|wrong_detail|Rates changed again. I'm retired, 62, my income is 75000, and I want higher returns.
+dev|b2|s|37|150000|1|0|missing_intent|I run a business, I'm 37, earn 150000 and we are buying a home; any thoughts?
+dev|b3|s|68|30000|2|3|missing_trigger|I'm retired, 68, on 30000; which account has no fees?
+dev|b1|c|28|120000|2|3|contradiction|New charges showed up. I'm 28, salaried, earn 120000, have never had any bank account, and want no fees.
+dev|b3|c|73|30000|1|1|contradiction|The rate change worries me. I'm retired, 73, get 30000, work full time at my job, and want better returns.
+dev|b1|c|39|60000|0|1|repetition|I'm comparing two banks since rates went up; I'm 39, salaried, on 60000, wanting a cheaper loan. Which bank is best?
+dev|b2|c|52|90000|2|3|repetition|I'm comparing two banks over new charges; I'm 52, run a business, on 90000, avoiding fees. Which bank is best?
+dev|b3|c|68|55000|1|1|repetition|I'm comparing two banks after the rate cut; I'm 68, retired, on 55000, wanting better savings. Which bank is best?
+dev|b1|s|34|80000|0|0|similarity|I'm salaried, 34, earning 80000 and buying a home; how do I get a lower loan rate?
+dev|b1|s|34|80000|0|0|similarity|Buying a home at 34, salaried and earning 80000; how can I get a lower home loan rate?
+holdout|b1|k|34|120000|1|2||new job higher savings returns salaried 34 120000
+holdout|b2|s|52|250000|2|3||My business account shows new charges; I'm 52, earning 250000, how do I avoid these fees?
+holdout|b3|c|68|45000|0|0||We are buying a flat for retirement. I'm retired, 68, on 45000, and need a lower loan rate.
+holdout|b2|k|44|150000|0|1||rate change cheaper loan business owner 44 150000
+holdout|b1|s|28|60000|1|1|missing_detail|Rates went up; where can savings earn better returns for a salaried person?
+holdout|b3|s|62|30000|2|3|wrong_detail|I'm retired, 26, on 30000 and see new fees; which bank has no charges?
+holdout|b2|s|37|90000|0|2|missing_trigger|I'm 37, run a business and earn 90000; where is a cheaper loan?
+holdout|b1|c|39|80000|2|3|contradiction|My bank started charging me. I'm 39, salaried, earn 80000, have been unemployed for years, and want no fees.
